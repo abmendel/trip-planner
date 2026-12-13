@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geneva Trip · Flight Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+<style>
+:root{
+  --bg:#f6f4ef; --card:#fff; --ink:#1b1f24; --muted:#6b7280; --line:#e6e2d9;
+  --red:#d52b1e; --alp:#2f5d50; --sky:#2563eb;
+  --AA:#0078d2; --UA:#1a3a8f; --DL:#c01933; --other:#8a8f98;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--sky)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px 60px}
+header{background:linear-gradient(135deg,#1d2b36 0%,#2f5d50 100%);color:#fff;padding:34px 0 80px}
+header .wrap{padding-bottom:0}
+.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:12px;opacity:.75}
+h1{font-family:Fraunces,serif;font-size:38px;margin:6px 0 8px;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:5px 12px;font-size:13px}
+.pill.live::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#4ade80;margin-right:7px}
+.pill.stale::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#facc15;margin-right:7px}
+main{margin-top:-56px}
+.grid{display:grid;gap:16px}
+.cards{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.strat{cursor:pointer;transition:transform .12s,box-shadow .12s;position:relative}
+.strat:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.07)}
+.strat.active{outline:2px solid var(--alp)}
+.strat .lbl{font-weight:600;font-size:14px}
+.strat .sub{color:var(--muted);font-size:12px}
+.strat .price{font-size:30px;font-weight:700;margin:10px 0 0;letter-spacing:-.02em}
+.strat .pp{color:var(--muted);font-size:12px}
+.strat .delta{font-size:12px;font-weight:600}
+.up{color:#b91c1c}.down{color:#15803d}
+.badge{display:inline-block;margin-bottom:6px;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;background:#ecfdf5;color:#047857}
+.lvl{display:inline-block;font-size:11px;padding:1px 7px;border-radius:6px;margin-top:6px;background:#f3f4f6}
+.lvl.low{background:#dcfce7;color:#166534}.lvl.typical{background:#fef9c3;color:#854d0e}.lvl.high{background:#fee2e2;color:#991b1b}
+h2{font-family:Fraunces,serif;font-weight:600;font-size:22px;margin:34px 0 12px}
+.row2{grid-template-columns:1.6fr 1fr}
+@media (max-width:860px){.row2{grid-template-columns:1fr}h1{font-size:30px}}
+.airline-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+.airline-row:last-child{border-bottom:0}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:8px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;user-select:none}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+select{border:1px solid var(--line);border-radius:8px;padding:5px 8px;font:inherit;font-size:13px;background:#fff}
+.flight{display:grid;grid-template-columns:110px 1fr 120px;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}
+.flight:last-child{border-bottom:0}
+.flight .fp{font-weight:700;font-size:20px}
+.flight .fp small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.seg{font-size:13px;color:#374151}
+.seg b{font-weight:600}
+.lay{font-size:12px;color:var(--muted)}
+.tag{display:inline-block;font-size:11px;font-weight:600;color:#fff;border-radius:5px;padding:1px 6px;margin-right:6px}
+.empty{padding:28px;text-align:center;color:var(--muted)}
+.setup{border:2px dashed #cbd5e1;background:#fff}
+.setup ol{margin:8px 0 0 18px;padding:0}
+.setup code{background:#f1f5f9;padding:1px 5px;border-radius:4px}
+.tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+.tab{padding:7px 14px;border-radius:9px;cursor:pointer;font-size:14px;font-weight:500;border:1px solid var(--line);background:#fff}
+.tab.on{background:var(--alp);color:#fff;border-color:var(--alp)}
+.day{display:grid;grid-template-columns:86px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.day:last-child{border-bottom:0}
+.day .d{font-weight:600;font-size:13px;color:var(--alp)}
+.day .t{font-weight:600}
+.day .x{color:var(--muted);font-size:13px}
+.note{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.note:last-child{border-bottom:0}
+.note span:first-child{flex:none}
+.err{color:#991b1b;font-size:13px}
+footer{color:var(--muted);font-size:12px;margin-top:40px;text-align:center}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;border-radius:9px;padding:6px 12px;font-size:13px;font-weight:500}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Live flight tracker · American · United · Delta</div>
+    <h1 id="title">Chicago → Geneva</h1>
+    <div>O'Hare (ORD) to Geneva (GVA), with Milan (MXP) as an alternate return · <b>May 17–24, 2027</b></div>
+    <div class="meta" id="meta"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="setup"></div>
+  <div class="grid cards" id="cards"></div>
+
+  <div class="grid row2" style="margin-top:16px">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <b>Cheapest fare per person, by day checked</b>
+        <span class="pp" id="histNote"></span>
+      </div>
+      <div style="height:260px;margin-top:10px"><canvas id="chart"></canvas></div>
+    </div>
+    <div class="card">
+      <b>Cheapest by airline</b>
+      <div class="pp" id="airlineFor" style="margin-bottom:6px"></div>
+      <div id="airlines"></div>
+    </div>
+  </div>
+
+  <h2>Flight options</h2>
+  <div class="card">
+    <div class="chips" id="filters"></div>
+    <div id="flights"></div>
+    <div class="pp" id="flightsNote" style="margin-top:10px"></div>
+  </div>
+
+  <h2>Trip plans</h2>
+  <div class="tabs" id="planTabs"></div>
+  <div class="grid row2">
+    <div class="card" id="plan"></div>
+    <div class="card">
+      <b>Route notes</b>
+      <div id="notes" style="margin-top:6px"></div>
+    </div>
+  </div>
+
+  <footer>Prices come from Google Flights through SerpApi. They are per person in economy, refreshed once a day, and may change at booking. Always confirm on the airline's site.</footer>
+</main>
+
+<script>
+const COLORS = {AA:'#0078d2', UA:'#1a3a8f', DL:'#c01933'};
+const NAMES = {AA:'American', UA:'United', DL:'Delta'};
+const LINE = ['#2f5d50','#d52b1e','#2563eb','#b45309','#8a8f98'];
+let CFG, LATEST, HIST = [], active = 'rt_gva', airlineFilter = new Set(), sortBy = 'price';
+
+const $ = s => document.querySelector(s);
+const money = v => v == null ? '—' : '$' + Math.round(v).toLocaleString();
+const dur = m => m ? `${Math.floor(m/60)}h ${m%60}m` : '';
+const t = s => s ? s.split(' ')[1] : '';
+const d = s => s ? new Date(s.replace(' ','T')).toLocaleDateString('en-US',{month:'short',day:'numeric'}) : '';
+
+async function getJSON(p){ try{ const r = await fetch(p + '?v=' + Date.now()); return r.ok ? r.json() : null }catch{ return null } }
+
+async function init(){
+  CFG = await getJSON('trip.json');
+  LATEST = await getJSON('data/latest.json');
+  HIST = (await getJSON('data/history.json')) || [];
+  $('#title').textContent = CFG.title;
+  renderMeta(); renderSetup(); renderCards(); renderChart(); renderAirlines(); renderFilters(); renderFlights(); renderPlans(); renderNotes();
+}
+
+function renderMeta(){
+  const m = [`<span class="pill">👥 ${CFG.travelers} travelers</span>`, `<span class="pill">✈︎ ${CFG.airlines.map(a=>NAMES[a]).join(' · ')}</span>`];
+  if (LATEST){
+    const ts = new Date(LATEST.fetched_at), hrs = (Date.now()-ts)/36e5;
+    m.unshift(`<span class="pill ${hrs<30?'live':'stale'}">Updated ${ts.toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}</span>`);
+  } else m.unshift('<span class="pill stale">Waiting for first price check</span>');
+  $('#meta').innerHTML = m.join('');
+}
+
+function renderSetup(){
+  if (LATEST) return;
+  $('#setup').innerHTML = `<div class="card setup" style="margin-bottom:16px">
+    <b>No prices yet.</b> The dashboard fills in after the first price check runs. To start the checks:
+    <ol>
+      <li>Create a free account at <a href="https://serpapi.com/users/sign_up" target="_blank">serpapi.com</a> (250 searches a month; this site uses about 155) and copy your API key.</li>
+      <li>In this GitHub repo, go to <b>Settings → Secrets and variables → Actions → New repository secret</b>. Name it <code>SERPAPI_KEY</code> and paste the key.</li>
+      <li>Go to <b>Actions → Fetch flight prices → Run workflow</b>. Prices appear here a minute or two later, and then update every morning.</li>
+    </ol></div>`;
+}
+
+function prevMin(id){
+  const h = HIST.filter(x => x.prices?.[id]?.min != null);
+  return h.length > 1 ? h[h.length-2].prices[id].min : null;
+}
+
+function renderCards(){
+  const mins = CFG.searches.filter(s=>s.filter_airlines).map(s => LATEST?.searches?.[s.id]?.min).filter(v=>v!=null);
+  const best = mins.length ? Math.min(...mins) : null;
+  $('#cards').innerHTML = CFG.searches.map(s => {
+    const r = LATEST?.searches?.[s.id] || {}, p = r.min, prev = prevMin(s.id);
+    let delta = '';
+    if (p != null && prev != null && p !== prev){
+      const diff = p - prev; delta = `<span class="delta ${diff>0?'up':'down'}">${diff>0?'▲':'▼'} ${money(Math.abs(diff))} vs last check</span>`;
+    }
+    const lvl = r.insights?.price_level;
+    return `<div class="card strat ${s.id===active?'active':''}" data-id="${s.id}">
+      ${p!=null && p===best && s.filter_airlines ? '<span class="badge">★ Cheapest option</span>' : ''}
+      <div class="lbl">${s.label}</div><div class="sub">${s.blurb}</div>
+      <div class="price">${money(p)}</div>
+      <div class="pp">per person${p!=null?` · ≈ ${money(p*CFG.travelers)} for ${CFG.travelers}`:''}</div>
+      ${delta}${lvl?`<div><span class="lvl ${lvl}">Google: ${lvl} for this route</span></div>`:''}
+      ${r.error?`<div class="err">Search failed: ${r.error}</div>`:''}
+    </div>`;
+  }).join('');
+  document.querySelectorAll('.strat').forEach(el => el.onclick = () => { active = el.dataset.id; airlineFilter.clear(); renderCards(); renderAirlines(); renderFilters(); renderFlights(); });
+}
+
+let chart;
+function renderChart(){
+  const labels = HIST.map(h => h.date);
+  $('#histNote').textContent = HIST.length ? `${HIST.length} day${HIST.length>1?'s':''} of data` : 'History builds up day by day';
+  const ds = CFG.searches.map((s,i) => ({
+    label: s.label, data: HIST.map(h => h.prices?.[s.id]?.min ?? null), borderColor: LINE[i], backgroundColor: LINE[i],
+    tension:.25, spanGaps:true, pointRadius: HIST.length<15?3:0, borderDash: s.filter_airlines?[]:[5,4]
+  }));
+  chart?.destroy();
+  chart = new Chart($('#chart'), {type:'line', data:{labels, datasets:ds}, options:{
+    maintainAspectRatio:false, interaction:{mode:'index',intersect:false},
+    plugins:{legend:{position:'bottom',labels:{boxWidth:10,font:{size:11}}}, tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${money(c.raw)}`}}},
+    scales:{y:{ticks:{callback:v=>'$'+v}}}
+  }});
+}
+
+function renderAirlines(){
+  const s = CFG.searches.find(x=>x.id===active), r = LATEST?.searches?.[active];
+  $('#airlineFor').textContent = s.label;
+  if (!r || !r.options?.length){ $('#airlines').innerHTML = '<div class="empty">No data yet</div>'; return; }
+  const ba = r.by_airline || {};
+  const codes = s.filter_airlines ? CFG.airlines : Object.keys(ba).sort((a,b)=>ba[a]-ba[b]).slice(0,6);
+  $('#airlines').innerHTML = codes.map(c => `<div class="airline-row">
+      <span><span class="dot" style="background:${COLORS[c]||'#8a8f98'}"></span>${NAMES[c]||c}</span>
+      <b>${ba[c]!=null?money(ba[c]):'<span class="pp">no fare found</span>'}</b></div>`).join('')
+    + (r.google_flights_url?`<div style="margin-top:12px"><a class="btn" href="${r.google_flights_url}" target="_blank">Open in Google Flights ↗</a></div>`:'');
+}
+
+function renderFilters(){
+  const s = CFG.searches.find(x=>x.id===active);
+  const codes = s.filter_airlines ? CFG.airlines : [...new Set((LATEST?.searches?.[active]?.options||[]).map(o=>o.primary))];
+  $('#filters').innerHTML = `<span class="pp">Airline:</span>` + codes.map(c=>`<span class="chip ${airlineFilter.has(c)?'on':''}" data-c="${c}">${NAMES[c]||c}</span>`).join('')
+    + `<span style="flex:1"></span><select id="sort"><option value="price">Sort by price</option><option value="duration">Sort by travel time</option><option value="stops">Sort by stops</option></select>`;
+  $('#sort').value = sortBy;
+  $('#sort').onchange = e => { sortBy = e.target.value; renderFlights(); };
+  document.querySelectorAll('.chip').forEach(el => el.onclick = () => { const c = el.dataset.c; airlineFilter.has(c)?airlineFilter.delete(c):airlineFilter.add(c); renderFilters(); renderFlights(); });
+}
+
+function renderFlights(){
+  const s = CFG.searches.find(x=>x.id===active), r = LATEST?.searches?.[active];
+  let opts = (r?.options||[]).filter(o => !airlineFilter.size || airlineFilter.has(o.primary));
+  const key = {price:o=>o.price, duration:o=>o.total_duration, stops:o=>o.stops*1e5+o.price}[sortBy];
+  opts = [...opts].sort((a,b)=>key(a)-key(b));
+  $('#flightsNote').textContent = s.type===3
+    ? `Showing the outbound flight. The price is for the whole open-jaw trip; you choose the ${s.legs[1].departure_id} → ORD return when you book.`
+    : 'Showing the outbound flight. The price is for the round trip; you choose the return flight when you book.';
+  if (!opts.length){ $('#flights').innerHTML = `<div class="empty">${r?'No flights match this filter.':'Flights appear here after the first price check.'}</div>`; return; }
+  $('#flights').innerHTML = opts.map(o => `<div class="flight">
+      <div class="fp">${money(o.price)}<small>${money(o.price*CFG.travelers)} for ${CFG.travelers}</small></div>
+      <div>
+        ${o.segments.map(g=>`<div class="seg"><span class="tag" style="background:${COLORS[g.code]||'#8a8f98'}">${g.flight_number||''}</span><b>${g.from} ${t(g.dep)}</b> → <b>${g.to} ${t(g.arr)}</b> <span class="lay">${d(g.dep)} · ${g.airline}${g.airplane?' · '+g.airplane:''}</span></div>`).join('')}
+        ${o.layovers.length?`<div class="lay">Layover: ${o.layovers.map(l=>`${l.id} ${dur(l.duration)}${l.overnight?' (overnight)':''}`).join(', ')}</div>`:''}
+      </div>
+      <div style="text-align:right"><b>${dur(o.total_duration)}</b><div class="lay">${o.stops===0?'Nonstop':o.stops+' stop'+(o.stops>1?'s':'')}</div></div>
+    </div>`).join('');
+}
+
+const PLANS = {
+  gva: {name:'Plan A · Geneva base', sub:'Uses the Geneva round trip. One hotel, with day trips by train.', days:[
+    ['Mon 5/17','Fly out of O\'Hare','Overnight flight, connecting through an East Coast or European hub.'],
+    ['Tue 5/18','Arrive in Geneva','Take the free airport transit ticket into town. Old Town, Jet d\'Eau, an easy first evening by the lake.'],
+    ['Wed 5/19','Lausanne & Lavaux','About 40 minutes by train. Walk the UNESCO vineyard terraces above Lake Geneva.'],
+    ['Thu 5/20','Montreux & Château de Chillon','Lakeside promenade and the castle; take the boat back if the weather is good.'],
+    ['Fri 5/21','Chamonix / Mont Blanc','Day trip into France. Aiguille du Midi cable car (check its spring opening dates).'],
+    ['Sat 5/22','Annecy or Gruyères','Canals and the lake in Annecy, or cheese and the castle in Gruyères.'],
+    ['Sun 5/23','Slow Geneva day','CERN Science Gateway, Bains des Pâquis, and a fondue for the last night.'],
+    ['Mon 5/24','Fly home from GVA','']]},
+  mxp: {name:'Plan B · Geneva → Milan', sub:'Uses an open-jaw ticket: fly into Geneva and home from Milan, with no backtracking.', days:[
+    ['Mon 5/17','Fly out of O\'Hare','Overnight to Geneva.'],
+    ['Tue 5/18','Arrive in Geneva','Old Town and the lakefront.'],
+    ['Wed 5/19','Lausanne & Lavaux','Vineyard terraces and lunch with a lake view.'],
+    ['Thu 5/20','Montreux → Zermatt (optional)','Spend the night near the Matterhorn, or stay on Lake Geneva.'],
+    ['Fri 5/21','Train over the Alps to Italy','Geneva/Brig → Simplon Pass → Stresa on Lake Maggiore, or straight to Milan (about 4h direct from Geneva).'],
+    ['Sat 5/22','Lake Como','Varenna, Bellagio and the ferries. An easy day trip from Milan.'],
+    ['Sun 5/23','Milan','Duomo rooftop, Galleria, and The Last Supper (book tickets well ahead).'],
+    ['Mon 5/24','Fly home from Malpensa','The Malpensa Express runs from Milan Centrale/Cadorna in about 50 minutes.']]},
+  rev: {name:'Plan C · Milan → Geneva', sub:'The reverse open jaw. Start in Italy and finish in Switzerland.', days:[
+    ['Mon 5/17','Fly out of O\'Hare','Overnight to Milan.'],
+    ['Tue 5/18','Arrive in Milan','Navigli canals and aperitivo.'],
+    ['Wed 5/19','Milan','Duomo and The Last Supper.'],
+    ['Thu 5/20','Lake Como','Stay the night in Varenna or Bellagio.'],
+    ['Fri 5/21','Train to Switzerland','Over the Simplon to Montreux or Lausanne.'],
+    ['Sat 5/22','Lavaux / Chamonix','Vineyards or a Mont Blanc day trip.'],
+    ['Sun 5/23','Geneva','Lakefront and Old Town.'],
+    ['Mon 5/24','Fly home from GVA','']]}
+};
+let planKey = 'mxp';
+function renderPlans(){
+  $('#planTabs').innerHTML = Object.entries(PLANS).map(([k,p])=>`<span class="tab ${k===planKey?'on':''}" data-k="${k}">${p.name.split(' · ')[1]}</span>`).join('');
+  document.querySelectorAll('.tab').forEach(el=>el.onclick=()=>{planKey=el.dataset.k;renderPlans();});
+  const p = PLANS[planKey];
+  const sid = {gva:'rt_gva',mxp:'oj_gva_mxp',rev:'oj_mxp_gva'}[planKey];
+  const pr = LATEST?.searches?.[sid]?.min;
+  $('#plan').innerHTML = `<div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><div><b>${p.name}</b><div class="pp">${p.sub}</div></div>
+    <div style="text-align:right"><b>${money(pr)}</b><div class="pp">current airfare per person</div></div></div>
+    <div style="margin-top:8px">${p.days.map(x=>`<div class="day"><div class="d">${x[0]}</div><div><div class="t">${x[1]}</div><div class="x">${x[2]}</div></div></div>`).join('')}</div>`;
+}
+
+function renderNotes(){
+  const n = [
+    ['🛫','No nonstop flights from O\'Hare to Geneva on American, United or Delta. Every option has at least one connection.'],
+    ['🔵','<b>United</b> is likely the strongest option. It flies nonstop to Geneva from Newark (daily) and Washington Dulles, and to Milan from Newark.'],
+    ['🔴','<b>Delta</b> stopped flying JFK–Geneva in Oct 2025. Its Geneva fares will connect through partners like Air France/KLM in Paris or Amsterdam.'],
+    ['🟦','<b>American</b> doesn\'t fly to Geneva itself. Its Milan route from Miami resumes March 4, 2027.'],
+    ['🚆','Geneva ↔ Milan by direct train takes about 4 hours, so an open-jaw ticket saves a day of backtracking. Book it on SBB or Trenitalia.'],
+    ['💡','Open-jaw fares are often close to round-trip fares. Compare the cards at the top before deciding.'],
+    ['📊','The dashed "benchmark" line tracks all airlines, including SWISS. It shows whether sticking to AA/UA/DL costs you extra.'],
+    ['🗓️','May 17–24 falls before Memorial Day weekend (May 29–31), which helps keep fares down.']
+  ];
+  $('#notes').innerHTML = n.map(x=>`<div class="note"><span>${x[0]}</span><span>${x[1]}</span></div>`).join('');
+}
+init();
+</script>
+</body>
+</html>
