@@ -2,7 +2,11 @@
   "title": "Chicago → Geneva · Spring 2027",
   "travelers": 2,
   "currency": "USD",
-  "airlines": ["AA", "UA", "DL"],
+  "airlines": [
+    "AA",
+    "UA",
+    "DL"
+  ],
   "searches": [
     {
       "id": "rt_gva",
@@ -21,8 +25,16 @@
       "blurb": "ORD → GVA, MXP → ORD",
       "type": 3,
       "legs": [
-        {"departure_id": "ORD", "arrival_id": "GVA", "date": "2027-05-17"},
-        {"departure_id": "MXP", "arrival_id": "ORD", "date": "2027-05-24"}
+        {
+          "departure_id": "ORD",
+          "arrival_id": "GVA",
+          "date": "2027-05-17"
+        },
+        {
+          "departure_id": "MXP",
+          "arrival_id": "ORD",
+          "date": "2027-05-24"
+        }
       ],
       "filter_airlines": true
     },
@@ -32,20 +44,17 @@
       "blurb": "ORD → MXP, GVA → ORD",
       "type": 3,
       "legs": [
-        {"departure_id": "ORD", "arrival_id": "MXP", "date": "2027-05-17"},
-        {"departure_id": "GVA", "arrival_id": "ORD", "date": "2027-05-24"}
+        {
+          "departure_id": "ORD",
+          "arrival_id": "MXP",
+          "date": "2027-05-17"
+        },
+        {
+          "departure_id": "GVA",
+          "arrival_id": "ORD",
+          "date": "2027-05-24"
+        }
       ],
-      "filter_airlines": true
-    },
-    {
-      "id": "rt_mxp",
-      "label": "Round trip · Milan",
-      "blurb": "ORD → MXP, MXP → ORD",
-      "type": 1,
-      "departure_id": "ORD",
-      "arrival_id": "MXP",
-      "outbound_date": "2027-05-17",
-      "return_date": "2027-05-24",
       "filter_airlines": true
     },
     {
@@ -59,5 +68,20 @@
       "return_date": "2027-05-24",
       "filter_airlines": false
     }
-  ]
+  ],
+  "hub_scan": {
+    "origin": "ORD",
+    "destination": "GVA",
+    "return_from": "GVA",
+    "outbound_date": "2027-05-17",
+    "return_date": "2027-05-24",
+    "hubs": [
+      "LHR",
+      "DUB",
+      "CDG",
+      "AMS",
+      "LIS"
+    ],
+    "every_days": 7
+  }
 }

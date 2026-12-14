@@ -1,0 +1,43 @@
+name: Custom flight search
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  search:
+    # Only the repo owner and collaborators can run searches (protects the SerpApi quota)
+    if: startsWith(github.event.issue.title, 'Flight search') && contains(fromJSON('["OWNER","COLLABORATOR","MEMBER"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run search
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: python scripts/custom_search.py
+      - name: Save results
+        run: |
+          git config user.name "flight-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Custom search #${{ github.event.issue.number }}"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+      - name: Reply and close issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} --body-file summary.md
+          gh issue close ${{ github.event.issue.number }}

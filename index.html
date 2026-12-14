@@ -76,6 +76,21 @@ select{border:1px solid var(--line);border-radius:8px;padding:5px 8px;font:inher
 .note:last-child{border-bottom:0}
 .note span:first-child{flex:none}
 .err{color:#991b1b;font-size:13px}
+form.search{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;align-items:end}
+form.search label{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+form.search input,form.search select{border:1px solid var(--line);border-radius:9px;padding:8px 10px;font:inherit;font-size:14px;background:#fff;text-transform:none}
+form.search input.code{text-transform:uppercase}
+form.search input.code::placeholder{text-transform:none}
+.check{flex-direction:row!important;align-items:center;gap:8px!important;font-size:13px!important;color:var(--ink)!important}
+button.go{background:var(--alp);color:#fff;border:0;border-radius:9px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer}
+.pending{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px 14px;margin-top:14px;font-size:14px}
+.hubtbl{width:100%;border-collapse:collapse;font-size:14px}
+.hubtbl th{text-align:left;font-size:12px;color:var(--muted);font-weight:500;padding:6px 8px;border-bottom:1px solid var(--line)}
+.hubtbl td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.save{color:#15803d;font-weight:600}.more{color:#b91c1c;font-weight:600}
+details.res{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:10px;background:#fff}
+details.res summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;list-style:none}
+.warn{font-size:12px;color:#92400e;background:#fffbeb;border-radius:8px;padding:8px 10px;margin-top:10px}
 footer{color:var(--muted);font-size:12px;margin-top:40px;text-align:center}
 .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;border-radius:9px;padding:6px 12px;font-size:13px;font-weight:500}
 </style>
@@ -116,6 +131,31 @@ footer{color:var(--muted);font-size:12px;margin-top:40px;text-align:center}
     <div class="pp" id="flightsNote" style="margin-top:10px"></div>
   </div>
 
+  <h2>European layover deals</h2>
+  <div class="card">
+    <div class="pp" style="margin-bottom:8px" id="hubIntro"></div>
+    <div id="hubs"></div>
+    <div class="warn">⚠️ These are <b>separate tickets</b>. If your first flight is late and you miss the second one, the second airline doesn't have to rebook you. Budget airlines also charge for checked bags, which aren't included here. The finder only pairs flights with a gap of 3+ hours, and the trip home includes a night in the layover city.</div>
+  </div>
+
+  <h2>Search any trip</h2>
+  <div class="card">
+    <form class="search" id="searchForm">
+      <label>From<input class="code" name="from" value="ORD" maxlength="3" list="airports" required></label>
+      <label>To<input class="code" name="to" placeholder="e.g. ZRH" maxlength="3" list="airports" required></label>
+      <label>Return from (optional)<input class="code" name="return_from" placeholder="same as To" maxlength="3" list="airports"></label>
+      <label>Depart<input type="date" name="depart" value="2027-05-17" required></label>
+      <label>Return (blank = one way)<input type="date" name="return" value="2027-05-24"></label>
+      <label>Airlines<select name="airlines"><option value="any">Any airline</option><option value="tracked">American, United, Delta only</option></select></label>
+      <label class="check"><input type="checkbox" name="hubs"> Also try European layover cities</label>
+      <button class="go" type="submit">Search</button>
+    </form>
+    <datalist id="airports"></datalist>
+    <div class="pp" style="margin-top:10px">Clicking Search opens a pre-filled request on GitHub. Click <b>Create</b> there, and results show up here in about 2–3 minutes. A basic search uses 1 of your monthly searches; adding layover cities uses about 16.</div>
+    <div id="pending"></div>
+    <div id="custom"></div>
+  </div>
+
   <h2>Trip plans</h2>
   <div class="tabs" id="planTabs"></div>
   <div class="grid row2">
@@ -133,7 +173,7 @@ footer{color:var(--muted);font-size:12px;margin-top:40px;text-align:center}
 const COLORS = {AA:'#0078d2', UA:'#1a3a8f', DL:'#c01933'};
 const NAMES = {AA:'American', UA:'United', DL:'Delta'};
 const LINE = ['#2f5d50','#d52b1e','#2563eb','#b45309','#8a8f98'];
-let CFG, LATEST, HIST = [], active = 'rt_gva', airlineFilter = new Set(), sortBy = 'price';
+let CFG, LATEST, HUBS, CUSTOM = [], ACCT, HIST = [], active = 'rt_gva', airlineFilter = new Set(), sortBy = 'price';
 
 const $ = s => document.querySelector(s);
 const money = v => v == null ? '—' : '$' + Math.round(v).toLocaleString();
@@ -147,8 +187,11 @@ async function init(){
   CFG = await getJSON('trip.json');
   LATEST = await getJSON('data/latest.json');
   HIST = (await getJSON('data/history.json')) || [];
+  HUBS = await getJSON('data/hubs.json');
+  CUSTOM = (await getJSON('data/custom.json')) || [];
+  ACCT = await getJSON('data/account.json');
   $('#title').textContent = CFG.title;
-  renderMeta(); renderSetup(); renderCards(); renderChart(); renderAirlines(); renderFilters(); renderFlights(); renderPlans(); renderNotes();
+  renderMeta(); renderSetup(); renderCards(); renderChart(); renderAirlines(); renderFilters(); renderFlights(); renderPlans(); renderNotes(); renderHubs(); renderSearch(); renderCustom();
 }
 
 function renderMeta(){
@@ -157,6 +200,7 @@ function renderMeta(){
     const ts = new Date(LATEST.fetched_at), hrs = (Date.now()-ts)/36e5;
     m.unshift(`<span class="pill ${hrs<30?'live':'stale'}">Updated ${ts.toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}</span>`);
   } else m.unshift('<span class="pill stale">Waiting for first price check</span>');
+  if (ACCT?.total_searches_left != null) m.push(`<span class="pill">🔎 ${ACCT.total_searches_left} of ${ACCT.searches_per_month} searches left this month</span>`);
   $('#meta').innerHTML = m.join('');
 }
 
@@ -206,6 +250,7 @@ function renderChart(){
     label: s.label, data: HIST.map(h => h.prices?.[s.id]?.min ?? null), borderColor: LINE[i], backgroundColor: LINE[i],
     tension:.25, spanGaps:true, pointRadius: HIST.length<15?3:0, borderDash: s.filter_airlines?[]:[5,4]
   }));
+  if (HIST.some(h=>h.prices?.hub_best?.min)) ds.push({label:'Best European layover deal', data:HIST.map(h=>h.prices?.hub_best?.min ?? null), borderColor:'#7c3aed', backgroundColor:'#7c3aed', tension:.25, spanGaps:true, pointRadius:3, borderDash:[2,3]});
   chart?.destroy();
   chart = new Chart($('#chart'), {type:'line', data:{labels, datasets:ds}, options:{
     maintainAspectRatio:false, interaction:{mode:'index',intersect:false},
@@ -245,14 +290,16 @@ function renderFlights(){
     ? `Showing the outbound flight. The price is for the whole open-jaw trip; you choose the ${s.legs[1].departure_id} → ORD return when you book.`
     : 'Showing the outbound flight. The price is for the round trip; you choose the return flight when you book.';
   if (!opts.length){ $('#flights').innerHTML = `<div class="empty">${r?'No flights match this filter.':'Flights appear here after the first price check.'}</div>`; return; }
-  $('#flights').innerHTML = opts.map(o => `<div class="flight">
+  $('#flights').innerHTML = opts.map(flightRow).join('');
+}
+function flightRow(o){ return `<div class="flight">
       <div class="fp">${money(o.price)}<small>${money(o.price*CFG.travelers)} for ${CFG.travelers}</small></div>
       <div>
         ${o.segments.map(g=>`<div class="seg"><span class="tag" style="background:${COLORS[g.code]||'#8a8f98'}">${g.flight_number||''}</span><b>${g.from} ${t(g.dep)}</b> → <b>${g.to} ${t(g.arr)}</b> <span class="lay">${d(g.dep)} · ${g.airline}${g.airplane?' · '+g.airplane:''}</span></div>`).join('')}
         ${o.layovers.length?`<div class="lay">Layover: ${o.layovers.map(l=>`${l.id} ${dur(l.duration)}${l.overnight?' (overnight)':''}`).join(', ')}</div>`:''}
       </div>
       <div style="text-align:right">${o.via_partner?`<div class="lay">Sold via ${NAMES[o.primary]} partner</div>`:''}<b>${dur(o.total_duration)}</b><div class="lay">${o.stops===0?'Nonstop':o.stops+' stop'+(o.stops>1?'s':'')}</div></div>
-    </div>`).join('');
+    </div>`;
 }
 
 const PLANS = {
@@ -308,6 +355,74 @@ function renderNotes(){
     ['🗓️','May 17–24 falls before Memorial Day weekend (May 29–31), which helps keep fares down.']
   ];
   $('#notes').innerHTML = n.map(x=>`<div class="note"><span>${x[0]}</span><span>${x[1]}</span></div>`).join('');
+}
+
+const legTxt = o => o ? o.segments.map(g=>`${g.flight_number} ${g.from}→${g.to}`).join(', ') + ` · ${o.segments[0].airline}` : '';
+const when = o => o ? `${d(o.segments[0].dep)} ${t(o.segments[0].dep)} → ${t(o.segments[o.segments.length-1].arr)}` : '';
+function hubTable(rows, baseline, baseLabel){
+  const ok = rows.filter(r=>r.total);
+  if (!rows.length) return '<div class="empty">No layover data yet.</div>';
+  return `<table class="hubtbl"><tr><th>Layover city</th><th>Total / person</th><th>${baseLabel}</th><th>The flights</th></tr>` + rows.map(r => {
+    if (!r.total) return `<tr><td><b>${r.hub}</b></td><td colspan="3" class="pp">${r.error?'Search failed':r.note||'No combination found'}</td></tr>`;
+    const diff = baseline!=null ? r.total - baseline : null;
+    return `<tr><td><b>${r.hub}</b>${r===ok[0]?'<div><span class="badge">Best</span></div>':''}</td>
+      <td><b style="font-size:17px">${money(r.total)}</b><div class="pp">${money(r.total*CFG.travelers)} for ${CFG.travelers}</div></td>
+      <td>${diff==null?'—':diff<0?`<span class="save">Save ${money(-diff)}</span>`:`<span class="more">+${money(diff)}</span>`}</td>
+      <td style="font-size:13px">
+        <div>① ${money(r.transatlantic.price)} round trip to ${r.hub}: ${legTxt(r.transatlantic)} <span class="pp">(${when(r.transatlantic)})</span></div>
+        <div>② ${money(r.onward.price)} on to destination: ${legTxt(r.onward)} <span class="pp">(${when(r.onward)} · ${dur(r.transfer_minutes)} to transfer)</span></div>
+        <div>③ ${money(r.back.price)} back to ${r.hub} the day before flying home: ${legTxt(r.back)} <span class="pp">(${when(r.back)})</span></div>
+      </td></tr>`;
+  }).join('') + '</table>';
+}
+function renderHubs(){
+  if (!HUBS){ $('#hubIntro').textContent = 'The first layover scan runs with the next price check and repeats weekly.'; $('#hubs').innerHTML=''; return; }
+  const base = LATEST?.searches?.rt_gva?.min, any = LATEST?.searches?.rt_gva_any?.min;
+  $('#hubIntro').innerHTML = `Fly any airline to a big European hub, then take a separate cheap flight (easyJet, SWISS, Aer Lingus…) to ${HUBS.destination}. Compared with the AA/UA/DL round trip (${money(base)}); the cheapest any-airline ticket is ${money(any)}. Scanned ${new Date(HUBS.fetched_at).toLocaleDateString('en-US',{month:'short',day:'numeric'})}, updated weekly.`;
+  $('#hubs').innerHTML = hubTable(HUBS.results, base, 'vs AA/UA/DL round trip');
+}
+
+const AIRPORTS = {ORD:'Chicago O\'Hare',MDW:'Chicago Midway',MKE:'Milwaukee',MSN:'Madison',GVA:'Geneva',ZRH:'Zurich',BSL:'Basel',MXP:'Milan Malpensa',LIN:'Milan Linate',BGY:'Milan Bergamo',LYS:'Lyon',NCE:'Nice',CDG:'Paris CDG',ORY:'Paris Orly',LHR:'London Heathrow',LGW:'London Gatwick',DUB:'Dublin',AMS:'Amsterdam',LIS:'Lisbon',FRA:'Frankfurt',MUC:'Munich',VIE:'Vienna',FCO:'Rome',VCE:'Venice',BCN:'Barcelona',MAD:'Madrid',KEF:'Reykjavik',BRU:'Brussels',CPH:'Copenhagen'};
+function renderSearch(){
+  $('#airports').innerHTML = Object.entries(AIRPORTS).map(([c,n])=>`<option value="${c}">${n}</option>`).join('');
+  $('#searchForm').onsubmit = e => {
+    e.preventDefault();
+    const f = new FormData(e.target), q = {
+      from: f.get('from').toUpperCase().trim(), to: f.get('to').toUpperCase().trim(),
+      return_from: (f.get('return_from')||'').toUpperCase().trim() || undefined,
+      depart: f.get('depart'), return: f.get('return') || undefined,
+      airlines: f.get('airlines'), hubs: !!f.get('hubs')
+    };
+    const route = `${q.from} → ${q.to}${q.return?` → ${q.return_from||q.to} → ${q.from}`:''}`;
+    const body = `Search request from the trip website. Click **Create** below; results appear on the site in about 2–3 minutes.\n\n\`\`\`json\n${JSON.stringify(q,null,1)}\n\`\`\``;
+    const url = `https://github.com/abmendel/trip-planner/issues/new?title=${encodeURIComponent('Flight search: '+route)}&body=${encodeURIComponent(body)}`;
+    window.open(url, '_blank');
+    const started = Date.now();
+    $('#pending').innerHTML = `<div class="pending">⏳ Waiting for <b>${route}</b>. After you click <b>Create</b> on GitHub, this page checks for results automatically.</div>`;
+    const poll = setInterval(async () => {
+      const c = (await getJSON('data/custom.json')) || [];
+      const hit = c.find(x => new Date(x.searched_at) > started - 60000 && x.query?.from===q.from && x.query?.to===q.to);
+      if (hit){ clearInterval(poll); CUSTOM = c; ACCT = await getJSON('data/account.json'); $('#pending').innerHTML=''; renderCustom(hit.id); renderMeta(); }
+      else if (Date.now()-started > 12*60000){ clearInterval(poll); $('#pending').innerHTML = '<div class="pending">Still no results. Check that the GitHub request was created, then refresh this page in a few minutes.</div>'; }
+    }, 20000);
+  };
+}
+function renderCustom(openId){
+  if (!CUSTOM.length){ $('#custom').innerHTML=''; return; }
+  $('#custom').innerHTML = '<div style="margin-top:18px"><b>Recent searches</b></div>' + CUSTOM.map((c,i) => {
+    const q = c.query || {};
+    const route = q.from ? `${q.from} → ${q.to}${q.return?` · home from ${q.return_from}`:' · one way'}` : `Search #${c.id}`;
+    const dates = q.depart ? `${q.depart}${q.return?' to '+q.return:''} · ${q.airlines==='tracked'?'AA/UA/DL':'any airline'}` : '';
+    if (c.error) return `<details class="res"><summary><b>${route}</b><span class="err">${c.error}</span></summary></details>`;
+    const dm = c.direct?.min, hb = (c.hubs||[]).find(h=>h.total);
+    return `<details class="res" ${c.id===openId||(openId==null&&i===0)?'open':''}><summary>
+        <span><b>${route}</b><div class="pp">${dates}</div></span>
+        <span style="text-align:right"><b>${money(dm)}</b> <span class="pp">per person</span>${hb?`<div class="pp">best layover deal: ${money(hb.total)} via ${hb.hub}</div>`:''}</span></summary>
+      <div style="margin-top:8px">${(c.direct?.options||[]).slice(0,8).map(flightRow).join('') || '<div class="empty">No fares found.</div>'}
+      ${c.direct?.google_flights_url?`<a class="btn" href="${c.direct.google_flights_url}" target="_blank">Open in Google Flights ↗</a>`:''}
+      ${c.hubs?`<div style="margin-top:14px"><b>European layover options</b></div>${hubTable(c.hubs, dm, 'vs direct ticket')}`:''}</div>
+    </details>`;
+  }).join('');
 }
 init();
 </script>
