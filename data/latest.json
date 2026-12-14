@@ -1,0 +1,2781 @@
+{
+ "fetched_at": "2026-12-14T00:23:24+00:00",
+ "searches": {
+  "rt_gva": {
+   "options": [
+    {
+     "price": 952,
+     "total_duration": 765,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "ZRH",
+       "name": "Zurich Airport",
+       "duration": 185,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 7",
+       "from": "ORD",
+       "to": "ZRH",
+       "dep": "2027-05-17 14:20",
+       "arr": "2027-05-18 06:10",
+       "duration": 530,
+       "airplane": "Airbus A340",
+       "overnight": true
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 2804",
+       "from": "ZRH",
+       "to": "GVA",
+       "dep": "2027-05-18 09:15",
+       "arr": "2027-05-18 10:05",
+       "duration": 50,
+       "airplane": "Airbus A320neo",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LX"
+     ],
+     "primary": "LX",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+    },
+    {
+     "price": 952,
+     "total_duration": 675,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "ZRH",
+       "name": "Zurich Airport",
+       "duration": 90,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 3",
+       "from": "ORD",
+       "to": "ZRH",
+       "dep": "2027-05-17 15:50",
+       "arr": "2027-05-18 07:45",
+       "duration": 535,
+       "airplane": "Boeing 767",
+       "overnight": true
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 2804",
+       "from": "ZRH",
+       "to": "GVA",
+       "dep": "2027-05-18 09:15",
+       "arr": "2027-05-18 10:05",
+       "duration": 50,
+       "airplane": "Airbus A320neo",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LX",
+      "UA"
+     ],
+     "primary": "UA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+    },
+    {
+     "price": 954,
+     "total_duration": 760,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "CDG",
+       "name": "A\u00e9roport de Paris-Charles de Gaulle",
+       "duration": 190,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Air France",
+       "code": "AF",
+       "flight_number": "AF 67",
+       "from": "ORD",
+       "to": "CDG",
+       "dep": "2027-05-17 18:10",
+       "arr": "2027-05-18 09:25",
+       "duration": 495,
+       "airplane": "Airbus A350",
+       "overnight": true
+      },
+      {
+       "airline": "Air France",
+       "code": "AF",
+       "flight_number": "AF 1442",
+       "from": "CDG",
+       "to": "GVA",
+       "dep": "2027-05-18 12:35",
+       "arr": "2027-05-18 13:50",
+       "duration": 75,
+       "airplane": "Airbus A220-300 Passenger",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "AF"
+     ],
+     "primary": "AF",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png"
+    },
+    {
+     "price": 955,
+     "total_duration": 810,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 220,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 86",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 18:00",
+       "arr": "2027-05-18 08:05",
+       "duration": 485,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 748",
+       "from": "LHR",
+       "to": "GVA",
+       "dep": "2027-05-18 11:45",
+       "arr": "2027-05-18 14:30",
+       "duration": 105,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "AA",
+      "BA"
+     ],
+     "primary": "AA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+    },
+    {
+     "price": 955,
+     "total_duration": 780,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 205,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 46",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 20:40",
+       "arr": "2027-05-18 10:30",
+       "duration": 470,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 750",
+       "from": "LHR",
+       "to": "GVA",
+       "dep": "2027-05-18 13:55",
+       "arr": "2027-05-18 16:40",
+       "duration": 105,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "AA",
+      "BA"
+     ],
+     "primary": "AA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+    },
+    {
+     "price": 955,
+     "total_duration": 730,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 150,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 98",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 23:00",
+       "arr": "2027-05-18 12:50",
+       "duration": 470,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 752",
+       "from": "LHR",
+       "to": "GVA",
+       "dep": "2027-05-18 15:20",
+       "arr": "2027-05-18 18:10",
+       "duration": 110,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "AA",
+      "BA"
+     ],
+     "primary": "AA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+    },
+    {
+     "price": 958,
+     "total_duration": 680,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "AMS",
+       "name": "Amsterdam Airport Schiphol",
+       "duration": 125,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "KLM",
+       "code": "KL",
+       "flight_number": "KL 612",
+       "from": "ORD",
+       "to": "AMS",
+       "dep": "2027-05-17 16:50",
+       "arr": "2027-05-18 07:35",
+       "duration": 465,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      },
+      {
+       "airline": "KLM",
+       "code": "KL",
+       "flight_number": "KL 1931",
+       "from": "AMS",
+       "to": "GVA",
+       "dep": "2027-05-18 09:40",
+       "arr": "2027-05-18 11:10",
+       "duration": 90,
+       "airplane": "Boeing 737",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "KL"
+     ],
+     "primary": "KL",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png"
+    },
+    {
+     "price": 966,
+     "total_duration": 720,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "FRA",
+       "name": "Frankfurt Airport",
+       "duration": 145,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 944",
+       "from": "ORD",
+       "to": "FRA",
+       "dep": "2027-05-17 15:15",
+       "arr": "2027-05-18 06:40",
+       "duration": 505,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      },
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 1214",
+       "from": "FRA",
+       "to": "GVA",
+       "dep": "2027-05-18 09:05",
+       "arr": "2027-05-18 10:15",
+       "duration": 70,
+       "airplane": "Airbus A320neo",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LH",
+      "UA"
+     ],
+     "primary": "UA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+    },
+    {
+     "price": 966,
+     "total_duration": 670,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "FRA",
+       "name": "Frankfurt Airport",
+       "duration": 100,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 431",
+       "from": "ORD",
+       "to": "FRA",
+       "dep": "2027-05-17 16:05",
+       "arr": "2027-05-18 07:25",
+       "duration": 500,
+       "airplane": "Boeing 747",
+       "overnight": true
+      },
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 1214",
+       "from": "FRA",
+       "to": "GVA",
+       "dep": "2027-05-18 09:05",
+       "arr": "2027-05-18 10:15",
+       "duration": 70,
+       "airplane": "Airbus A320neo",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LH"
+     ],
+     "primary": "LH",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+    },
+    {
+     "price": 966,
+     "total_duration": 730,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "FRA",
+       "name": "Frankfurt Airport",
+       "duration": 145,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 433",
+       "from": "ORD",
+       "to": "FRA",
+       "dep": "2027-05-17 22:30",
+       "arr": "2027-05-18 14:05",
+       "duration": 515,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 1218",
+       "from": "FRA",
+       "to": "GVA",
+       "dep": "2027-05-18 16:30",
+       "arr": "2027-05-18 17:40",
+       "duration": 70,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LH"
+     ],
+     "primary": "LH",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+    },
+    {
+     "price": 985,
+     "total_duration": 700,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 115,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 296",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 22:00",
+       "arr": "2027-05-18 12:00",
+       "duration": 480,
+       "airplane": "Boeing 777",
+       "overnight": true
+      },
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 750",
+       "from": "LHR",
+       "to": "GVA",
+       "dep": "2027-05-18 13:55",
+       "arr": "2027-05-18 16:40",
+       "duration": 105,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "BA"
+     ],
+     "primary": "BA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+    },
+    {
+     "price": 997,
+     "total_duration": 650,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 80,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 294",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 17:00",
+       "arr": "2027-05-18 06:50",
+       "duration": 470,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 744",
+       "from": "LHR",
+       "to": "GVA",
+       "dep": "2027-05-18 08:10",
+       "arr": "2027-05-18 10:50",
+       "duration": 100,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "BA"
+     ],
+     "primary": "BA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+    }
+   ],
+   "min": 952,
+   "by_airline": {
+    "LX": 952,
+    "UA": 952,
+    "AF": 954,
+    "AA": 955,
+    "KL": 958,
+    "LH": 966,
+    "BA": 985
+   },
+   "insights": {
+    "lowest_price": null,
+    "price_level": null,
+    "typical_price_range": null
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoqEgoyMDI3LTA1LTE3MgJBQTICVUEyAkRMagcIARIDT1JEcgcIARIDR1ZBGioSCjIwMjctMDUtMjQyAkFBMgJVQTICRExqBwgBEgNHVkFyBwgBEgNPUkRAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  "oj_gva_mxp": {
+   "options": [
+    {
+     "price": 1213,
+     "total_duration": 680,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "AMS",
+       "name": "Amsterdam Airport Schiphol",
+       "duration": 125,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "KLM",
+       "code": "KL",
+       "flight_number": "KL 612",
+       "from": "ORD",
+       "to": "AMS",
+       "dep": "2027-05-17 16:50",
+       "arr": "2027-05-18 07:35",
+       "duration": 465,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      },
+      {
+       "airline": "KLM",
+       "code": "KL",
+       "flight_number": "KL 1931",
+       "from": "AMS",
+       "to": "GVA",
+       "dep": "2027-05-18 09:40",
+       "arr": "2027-05-18 11:10",
+       "duration": 90,
+       "airplane": "Boeing 737",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "KL"
+     ],
+     "primary": "KL",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png"
+    },
+    {
+     "price": 1216,
+     "total_duration": 670,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "FRA",
+       "name": "Frankfurt Airport",
+       "duration": 100,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 431",
+       "from": "ORD",
+       "to": "FRA",
+       "dep": "2027-05-17 16:05",
+       "arr": "2027-05-18 07:25",
+       "duration": 500,
+       "airplane": "Boeing 747",
+       "overnight": true
+      },
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 1214",
+       "from": "FRA",
+       "to": "GVA",
+       "dep": "2027-05-18 09:05",
+       "arr": "2027-05-18 10:15",
+       "duration": 70,
+       "airplane": "Airbus A320neo",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LH"
+     ],
+     "primary": "LH",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+    },
+    {
+     "price": 1237,
+     "total_duration": 650,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 80,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 294",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 17:00",
+       "arr": "2027-05-18 06:50",
+       "duration": 470,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 744",
+       "from": "LHR",
+       "to": "GVA",
+       "dep": "2027-05-18 08:10",
+       "arr": "2027-05-18 10:50",
+       "duration": 100,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "BA"
+     ],
+     "primary": "BA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+    },
+    {
+     "price": 1237,
+     "total_duration": 700,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 115,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 296",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 22:00",
+       "arr": "2027-05-18 12:00",
+       "duration": 480,
+       "airplane": "Boeing 777",
+       "overnight": true
+      },
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 750",
+       "from": "LHR",
+       "to": "GVA",
+       "dep": "2027-05-18 13:55",
+       "arr": "2027-05-18 16:40",
+       "duration": 105,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "BA"
+     ],
+     "primary": "BA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+    },
+    {
+     "price": 1407,
+     "total_duration": 725,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 130,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 298",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 19:25",
+       "arr": "2027-05-18 09:35",
+       "duration": 490,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 748",
+       "from": "LHR",
+       "to": "GVA",
+       "dep": "2027-05-18 11:45",
+       "arr": "2027-05-18 14:30",
+       "duration": 105,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "BA"
+     ],
+     "primary": "BA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+    },
+    {
+     "price": 1420,
+     "total_duration": 688,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "IAD",
+       "name": "Dulles International Airport",
+       "duration": 74,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 1128",
+       "from": "ORD",
+       "to": "IAD",
+       "dep": "2027-05-17 13:12",
+       "arr": "2027-05-17 16:01",
+       "duration": 109,
+       "airplane": "Boeing 737",
+       "overnight": false
+      },
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 748",
+       "from": "IAD",
+       "to": "GVA",
+       "dep": "2027-05-17 17:15",
+       "arr": "2027-05-18 07:40",
+       "duration": 505,
+       "airplane": "Boeing 767",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "UA"
+     ],
+     "primary": "UA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png"
+    },
+    {
+     "price": 1672,
+     "total_duration": 755,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "EWR",
+       "name": "Newark Liberty International Airport",
+       "duration": 130,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 1857",
+       "from": "ORD",
+       "to": "EWR",
+       "dep": "2027-05-17 11:45",
+       "arr": "2027-05-17 15:00",
+       "duration": 135,
+       "airplane": "Boeing 737",
+       "overnight": false
+      },
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 956",
+       "from": "EWR",
+       "to": "GVA",
+       "dep": "2027-05-17 17:10",
+       "arr": "2027-05-18 07:20",
+       "duration": 490,
+       "airplane": "Boeing 767",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "UA"
+     ],
+     "primary": "UA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png"
+    }
+   ],
+   "min": 1213,
+   "by_airline": {
+    "KL": 1213,
+    "LH": 1216,
+    "BA": 1237,
+    "UA": 1420
+   },
+   "insights": {
+    "lowest_price": null,
+    "price_level": null,
+    "typical_price_range": null
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoqEgoyMDI3LTA1LTE3MgJBQTICVUEyAkRMagcIARIDT1JEcgcIARIDR1ZBGioSCjIwMjctMDUtMjQyAkFBMgJVQTICRExqBwgBEgNNWFByBwgBEgNPUkRAAUgBcAGYAQM&tfu=EgIIAQ"
+  },
+  "oj_mxp_gva": {
+   "options": [
+    {
+     "price": 1212,
+     "total_duration": 535,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 416",
+       "from": "ORD",
+       "to": "MXP",
+       "dep": "2027-05-17 21:25",
+       "arr": "2027-05-18 13:20",
+       "duration": 535,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "UA"
+     ],
+     "primary": "UA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png"
+    },
+    {
+     "price": 1218,
+     "total_duration": 785,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "JFK",
+       "name": "John F. Kennedy International Airport",
+       "duration": 151,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Delta",
+       "code": "DL",
+       "flight_number": "DL 5799",
+       "from": "ORD",
+       "to": "JFK",
+       "dep": "2027-05-17 10:40",
+       "arr": "2027-05-17 14:04",
+       "duration": 144,
+       "airplane": "Embraer 175",
+       "overnight": false
+      },
+      {
+       "airline": "Delta",
+       "code": "DL",
+       "flight_number": "DL 286",
+       "from": "JFK",
+       "to": "MXP",
+       "dep": "2027-05-17 16:35",
+       "arr": "2027-05-18 06:45",
+       "duration": 490,
+       "airplane": "Boeing 767",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "DL"
+     ],
+     "primary": "DL",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png"
+    },
+    {
+     "price": 1220,
+     "total_duration": 715,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "MUC",
+       "name": "Munich International Airport",
+       "duration": 135,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 435",
+       "from": "ORD",
+       "to": "MUC",
+       "dep": "2027-05-17 21:40",
+       "arr": "2027-05-18 13:10",
+       "duration": 510,
+       "airplane": "Airbus A350",
+       "overnight": true
+      },
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 1856",
+       "from": "MUC",
+       "to": "MXP",
+       "dep": "2027-05-18 15:25",
+       "arr": "2027-05-18 16:35",
+       "duration": 70,
+       "airplane": "Airbus A319",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LH"
+     ],
+     "primary": "LH",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+    },
+    {
+     "price": 1231,
+     "total_duration": 670,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "FRA",
+       "name": "Frankfurt Airport",
+       "duration": 90,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 431",
+       "from": "ORD",
+       "to": "FRA",
+       "dep": "2027-05-17 16:05",
+       "arr": "2027-05-18 07:25",
+       "duration": 500,
+       "airplane": "Boeing 747",
+       "overnight": true
+      },
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 248",
+       "from": "FRA",
+       "to": "MXP",
+       "dep": "2027-05-18 08:55",
+       "arr": "2027-05-18 10:15",
+       "duration": 80,
+       "airplane": "Airbus A321",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LH"
+     ],
+     "primary": "LH",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+    },
+    {
+     "price": 1235,
+     "total_duration": 709,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "PHL",
+       "name": "Philadelphia International Airport",
+       "duration": 92,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 606",
+       "from": "ORD",
+       "to": "PHL",
+       "dep": "2027-05-17 15:16",
+       "arr": "2027-05-17 18:33",
+       "duration": 137,
+       "airplane": "Boeing 737",
+       "overnight": false
+      },
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 298",
+       "from": "PHL",
+       "to": "MXP",
+       "dep": "2027-05-17 20:05",
+       "arr": "2027-05-18 10:05",
+       "duration": 480,
+       "airplane": "Boeing 787",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "AA"
+     ],
+     "primary": "AA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png"
+    },
+    {
+     "price": 1235,
+     "total_duration": 798,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "JFK",
+       "name": "John F. Kennedy International Airport",
+       "duration": 165,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 1387",
+       "from": "ORD",
+       "to": "JFK",
+       "dep": "2027-05-17 12:47",
+       "arr": "2027-05-17 16:15",
+       "duration": 148,
+       "airplane": "Airbus A319",
+       "overnight": false
+      },
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 198",
+       "from": "JFK",
+       "to": "MXP",
+       "dep": "2027-05-17 19:00",
+       "arr": "2027-05-18 09:05",
+       "duration": 485,
+       "airplane": "Boeing 777",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "AA"
+     ],
+     "primary": "AA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png"
+    },
+    {
+     "price": 1272,
+     "total_duration": 675,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "EWR",
+       "name": "Newark Liberty International Airport",
+       "duration": 57,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 2414",
+       "from": "ORD",
+       "to": "EWR",
+       "dep": "2027-05-17 13:10",
+       "arr": "2027-05-17 16:23",
+       "duration": 133,
+       "airplane": "Boeing 737",
+       "overnight": false
+      },
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 19",
+       "from": "EWR",
+       "to": "MXP",
+       "dep": "2027-05-17 17:20",
+       "arr": "2027-05-18 07:25",
+       "duration": 485,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "UA"
+     ],
+     "primary": "UA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png"
+    },
+    {
+     "price": 1283,
+     "total_duration": 735,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "BOS",
+       "name": "Boston Logan International Airport",
+       "duration": 134,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Delta",
+       "code": "DL",
+       "flight_number": "DL 1818",
+       "from": "ORD",
+       "to": "BOS",
+       "dep": "2027-05-17 14:10",
+       "arr": "2027-05-17 17:41",
+       "duration": 151,
+       "airplane": "Airbus A319",
+       "overnight": false
+      },
+      {
+       "airline": "Delta",
+       "code": "DL",
+       "flight_number": "DL 268",
+       "from": "BOS",
+       "to": "MXP",
+       "dep": "2027-05-17 19:55",
+       "arr": "2027-05-18 09:25",
+       "duration": 450,
+       "airplane": "Airbus A330",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "DL"
+     ],
+     "primary": "DL",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png"
+    }
+   ],
+   "min": 1212,
+   "by_airline": {
+    "UA": 1212,
+    "DL": 1218,
+    "LH": 1220,
+    "AA": 1235
+   },
+   "insights": {
+    "lowest_price": null,
+    "price_level": null,
+    "typical_price_range": null
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoqEgoyMDI3LTA1LTE3MgJBQTICVUEyAkRMagcIARIDT1JEcgcIARIDTVhQGioSCjIwMjctMDUtMjQyAkFBMgJVQTICRExqBwgBEgNHVkFyBwgBEgNPUkRAAUgBcAGYAQM&tfu=EgIIAQ"
+  },
+  "rt_mxp": {
+   "options": [
+    {
+     "price": 1460,
+     "total_duration": 535,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 416",
+       "from": "ORD",
+       "to": "MXP",
+       "dep": "2027-05-17 21:25",
+       "arr": "2027-05-18 13:20",
+       "duration": 535,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "UA"
+     ],
+     "primary": "UA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png"
+    },
+    {
+     "price": 1464,
+     "total_duration": 715,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "YUL",
+       "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+       "duration": 120,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Air Canada",
+       "code": "AC",
+       "flight_number": "AC 8482",
+       "from": "ORD",
+       "to": "YUL",
+       "dep": "2027-05-17 15:15",
+       "arr": "2027-05-17 18:30",
+       "duration": 135,
+       "airplane": "Embraer 175",
+       "overnight": false
+      },
+      {
+       "airline": "Air Canada",
+       "code": "AC",
+       "flight_number": "AC 894",
+       "from": "YUL",
+       "to": "MXP",
+       "dep": "2027-05-17 20:30",
+       "arr": "2027-05-18 10:10",
+       "duration": 460,
+       "airplane": "Airbus A330",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "AC"
+     ],
+     "primary": "AC",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png"
+    },
+    {
+     "price": 1468,
+     "total_duration": 715,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "MUC",
+       "name": "Munich International Airport",
+       "duration": 135,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 435",
+       "from": "ORD",
+       "to": "MUC",
+       "dep": "2027-05-17 21:40",
+       "arr": "2027-05-18 13:10",
+       "duration": 510,
+       "airplane": "Airbus A350",
+       "overnight": true
+      },
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 1856",
+       "from": "MUC",
+       "to": "MXP",
+       "dep": "2027-05-18 15:25",
+       "arr": "2027-05-18 16:35",
+       "duration": 70,
+       "airplane": "Airbus A319",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LH"
+     ],
+     "primary": "LH",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+    },
+    {
+     "price": 1472,
+     "total_duration": 709,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "PHL",
+       "name": "Philadelphia International Airport",
+       "duration": 92,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 606",
+       "from": "ORD",
+       "to": "PHL",
+       "dep": "2027-05-17 15:16",
+       "arr": "2027-05-17 18:33",
+       "duration": 137,
+       "airplane": "Boeing 737",
+       "overnight": false
+      },
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 298",
+       "from": "PHL",
+       "to": "MXP",
+       "dep": "2027-05-17 20:05",
+       "arr": "2027-05-18 10:05",
+       "duration": 480,
+       "airplane": "Boeing 787",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "AA"
+     ],
+     "primary": "AA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png"
+    },
+    {
+     "price": 1472,
+     "total_duration": 815,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "CDG",
+       "name": "A\u00e9roport de Paris-Charles de Gaulle",
+       "duration": 230,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Air France",
+       "code": "AF",
+       "flight_number": "AF 67",
+       "from": "ORD",
+       "to": "CDG",
+       "dep": "2027-05-17 18:10",
+       "arr": "2027-05-18 09:25",
+       "duration": 495,
+       "airplane": "Airbus A350",
+       "overnight": true
+      },
+      {
+       "airline": "Air France",
+       "code": "AF",
+       "flight_number": "AF 1230",
+       "from": "CDG",
+       "to": "MXP",
+       "dep": "2027-05-18 13:15",
+       "arr": "2027-05-18 14:45",
+       "duration": 90,
+       "airplane": "Airbus A220-300 Passenger",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "AF"
+     ],
+     "primary": "AF",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png"
+    },
+    {
+     "price": 1479,
+     "total_duration": 670,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "FRA",
+       "name": "Frankfurt Airport",
+       "duration": 90,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 431",
+       "from": "ORD",
+       "to": "FRA",
+       "dep": "2027-05-17 16:05",
+       "arr": "2027-05-18 07:25",
+       "duration": 500,
+       "airplane": "Boeing 747",
+       "overnight": true
+      },
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 248",
+       "from": "FRA",
+       "to": "MXP",
+       "dep": "2027-05-18 08:55",
+       "arr": "2027-05-18 10:15",
+       "duration": 80,
+       "airplane": "Airbus A321",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LH"
+     ],
+     "primary": "LH",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+    },
+    {
+     "price": 1479,
+     "total_duration": 720,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "FRA",
+       "name": "Frankfurt Airport",
+       "duration": 135,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 944",
+       "from": "ORD",
+       "to": "FRA",
+       "dep": "2027-05-17 15:15",
+       "arr": "2027-05-18 06:40",
+       "duration": 505,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      },
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 248",
+       "from": "FRA",
+       "to": "MXP",
+       "dep": "2027-05-18 08:55",
+       "arr": "2027-05-18 10:15",
+       "duration": 80,
+       "airplane": "Airbus A321",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LH",
+      "UA"
+     ],
+     "primary": "UA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+    },
+    {
+     "price": 1479,
+     "total_duration": 710,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "FRA",
+       "name": "Frankfurt Airport",
+       "duration": 115,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 433",
+       "from": "ORD",
+       "to": "FRA",
+       "dep": "2027-05-17 22:30",
+       "arr": "2027-05-18 14:05",
+       "duration": 515,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 252",
+       "from": "FRA",
+       "to": "MXP",
+       "dep": "2027-05-18 16:00",
+       "arr": "2027-05-18 17:20",
+       "duration": 80,
+       "airplane": "Embraer 190",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LH"
+     ],
+     "primary": "LH",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+    },
+    {
+     "price": 1510,
+     "total_duration": 925,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "EWR",
+       "name": "Newark Liberty International Airport",
+       "duration": 305,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 1511",
+       "from": "ORD",
+       "to": "EWR",
+       "dep": "2027-05-17 09:00",
+       "arr": "2027-05-17 12:15",
+       "duration": 135,
+       "airplane": "Boeing 737",
+       "overnight": false
+      },
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 19",
+       "from": "EWR",
+       "to": "MXP",
+       "dep": "2027-05-17 17:20",
+       "arr": "2027-05-18 07:25",
+       "duration": 485,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "UA"
+     ],
+     "primary": "UA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png"
+    },
+    {
+     "price": 1520,
+     "total_duration": 675,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "EWR",
+       "name": "Newark Liberty International Airport",
+       "duration": 57,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 2414",
+       "from": "ORD",
+       "to": "EWR",
+       "dep": "2027-05-17 13:10",
+       "arr": "2027-05-17 16:23",
+       "duration": 133,
+       "airplane": "Boeing 737",
+       "overnight": false
+      },
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 19",
+       "from": "EWR",
+       "to": "MXP",
+       "dep": "2027-05-17 17:20",
+       "arr": "2027-05-18 07:25",
+       "duration": 485,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "UA"
+     ],
+     "primary": "UA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png"
+    },
+    {
+     "price": 1539,
+     "total_duration": 735,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "BOS",
+       "name": "Boston Logan International Airport",
+       "duration": 134,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Delta",
+       "code": "DL",
+       "flight_number": "DL 1818",
+       "from": "ORD",
+       "to": "BOS",
+       "dep": "2027-05-17 14:10",
+       "arr": "2027-05-17 17:41",
+       "duration": 151,
+       "airplane": "Airbus A319",
+       "overnight": false
+      },
+      {
+       "airline": "Delta",
+       "code": "DL",
+       "flight_number": "DL 268",
+       "from": "BOS",
+       "to": "MXP",
+       "dep": "2027-05-17 19:55",
+       "arr": "2027-05-18 09:25",
+       "duration": 450,
+       "airplane": "Airbus A330",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "DL"
+     ],
+     "primary": "DL",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png"
+    },
+    {
+     "price": 1545,
+     "total_duration": 705,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 105,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 98",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 23:00",
+       "arr": "2027-05-18 12:50",
+       "duration": 470,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 586",
+       "from": "LHR",
+       "to": "MXP",
+       "dep": "2027-05-18 14:35",
+       "arr": "2027-05-18 17:45",
+       "duration": 130,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "AA",
+      "BA"
+     ],
+     "primary": "AA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+    }
+   ],
+   "min": 1460,
+   "by_airline": {
+    "UA": 1460,
+    "AC": 1464,
+    "LH": 1468,
+    "AA": 1472,
+    "AF": 1472,
+    "DL": 1539
+   },
+   "insights": {
+    "lowest_price": null,
+    "price_level": null,
+    "typical_price_range": null
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoqEgoyMDI3LTA1LTE3MgJBQTICVUEyAkRMagcIARIDT1JEcgcIARIDTVhQGioSCjIwMjctMDUtMjQyAkFBMgJVQTICRExqBwgBEgNNWFByBwgBEgNPUkRAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  "rt_gva_any": {
+   "options": [
+    {
+     "price": 791,
+     "total_duration": 801,
+     "stops": 5,
+     "layovers": [
+      {
+       "id": "ZRH",
+       "name": "Zurich Airport",
+       "duration": 59,
+       "overnight": false
+      },
+      {
+       "id": "ZDJ",
+       "name": "Bern",
+       "duration": 6,
+       "overnight": false
+      },
+      {
+       "id": "ZHF",
+       "name": "Fribourg",
+       "duration": 1,
+       "overnight": false
+      },
+      {
+       "id": "QLS",
+       "name": "Lausanne",
+       "duration": 3,
+       "overnight": false
+      },
+      {
+       "id": "ZHT",
+       "name": "Geneva",
+       "duration": 5,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 7",
+       "from": "ORD",
+       "to": "ZRH",
+       "dep": "2027-05-17 14:20",
+       "arr": "2027-05-18 06:10",
+       "duration": 530,
+       "airplane": "Airbus A340",
+       "overnight": true
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9468",
+       "from": "ZRH",
+       "to": "ZDJ",
+       "dep": "2027-05-18 07:09",
+       "arr": "2027-05-18 08:28",
+       "duration": 79,
+       "airplane": "Train",
+       "overnight": false
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9468",
+       "from": "ZDJ",
+       "to": "ZHF",
+       "dep": "2027-05-18 08:34",
+       "arr": "2027-05-18 08:56",
+       "duration": 22,
+       "airplane": "Train",
+       "overnight": false
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9468",
+       "from": "ZHF",
+       "to": "QLS",
+       "dep": "2027-05-18 08:57",
+       "arr": "2027-05-18 09:43",
+       "duration": 46,
+       "airplane": "Train",
+       "overnight": false
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9468",
+       "from": "QLS",
+       "to": "ZHT",
+       "dep": "2027-05-18 09:46",
+       "arr": "2027-05-18 10:29",
+       "duration": 43,
+       "airplane": "Train",
+       "overnight": false
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9468",
+       "from": "ZHT",
+       "to": "GVA",
+       "dep": "2027-05-18 10:34",
+       "arr": "2027-05-18 10:41",
+       "duration": 7,
+       "airplane": "Train",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LX"
+     ],
+     "primary": "LX",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+    },
+    {
+     "price": 791,
+     "total_duration": 812,
+     "stops": 5,
+     "layovers": [
+      {
+       "id": "ZRH",
+       "name": "Zurich Airport",
+       "duration": 79,
+       "overnight": false
+      },
+      {
+       "id": "ZDJ",
+       "name": "Bern",
+       "duration": 6,
+       "overnight": false
+      },
+      {
+       "id": "ZHF",
+       "name": "Fribourg",
+       "duration": 1,
+       "overnight": false
+      },
+      {
+       "id": "QLS",
+       "name": "Lausanne",
+       "duration": 3,
+       "overnight": false
+      },
+      {
+       "id": "ZHT",
+       "name": "Geneva",
+       "duration": 3,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9",
+       "from": "ORD",
+       "to": "ZRH",
+       "dep": "2027-05-17 19:05",
+       "arr": "2027-05-18 10:50",
+       "duration": 525,
+       "airplane": "Boeing 777",
+       "overnight": true
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9408",
+       "from": "ZRH",
+       "to": "ZDJ",
+       "dep": "2027-05-18 12:09",
+       "arr": "2027-05-18 13:28",
+       "duration": 79,
+       "airplane": "Train",
+       "overnight": false
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9408",
+       "from": "ZDJ",
+       "to": "ZHF",
+       "dep": "2027-05-18 13:34",
+       "arr": "2027-05-18 13:56",
+       "duration": 22,
+       "airplane": "Train",
+       "overnight": false
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9408",
+       "from": "ZHF",
+       "to": "QLS",
+       "dep": "2027-05-18 13:57",
+       "arr": "2027-05-18 14:43",
+       "duration": 46,
+       "airplane": "Train",
+       "overnight": false
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9408",
+       "from": "QLS",
+       "to": "ZHT",
+       "dep": "2027-05-18 14:46",
+       "arr": "2027-05-18 15:25",
+       "duration": 39,
+       "airplane": "Train",
+       "overnight": false
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9408",
+       "from": "ZHT",
+       "to": "GVA",
+       "dep": "2027-05-18 15:28",
+       "arr": "2027-05-18 15:37",
+       "duration": 9,
+       "airplane": "Train",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LX"
+     ],
+     "primary": "LX",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+    },
+    {
+     "price": 791,
+     "total_duration": 862,
+     "stops": 4,
+     "layovers": [
+      {
+       "id": "ZRH",
+       "name": "Zurich Airport",
+       "duration": 138,
+       "overnight": false
+      },
+      {
+       "id": "ZDJ",
+       "name": "Bern",
+       "duration": 6,
+       "overnight": false
+      },
+      {
+       "id": "ZHF",
+       "name": "Fribourg",
+       "duration": 1,
+       "overnight": false
+      },
+      {
+       "id": "QLS",
+       "name": "Lausanne",
+       "duration": 2,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9",
+       "from": "ORD",
+       "to": "ZRH",
+       "dep": "2027-05-17 19:05",
+       "arr": "2027-05-18 10:50",
+       "duration": 525,
+       "airplane": "Boeing 777",
+       "overnight": true
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9410",
+       "from": "ZRH",
+       "to": "ZDJ",
+       "dep": "2027-05-18 13:08",
+       "arr": "2027-05-18 14:28",
+       "duration": 80,
+       "airplane": "Train",
+       "overnight": false
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9410",
+       "from": "ZDJ",
+       "to": "ZHF",
+       "dep": "2027-05-18 14:34",
+       "arr": "2027-05-18 14:56",
+       "duration": 22,
+       "airplane": "Train",
+       "overnight": false
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9410",
+       "from": "ZHF",
+       "to": "QLS",
+       "dep": "2027-05-18 14:57",
+       "arr": "2027-05-18 15:47",
+       "duration": 50,
+       "airplane": "Train",
+       "overnight": false
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9410",
+       "from": "QLS",
+       "to": "GVA",
+       "dep": "2027-05-18 15:49",
+       "arr": "2027-05-18 16:27",
+       "duration": 38,
+       "airplane": "Train",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LX"
+     ],
+     "primary": "LX",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+    },
+    {
+     "price": 904,
+     "total_duration": 750,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 155,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 929",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 16:05",
+       "arr": "2027-05-18 06:20",
+       "duration": 495,
+       "airplane": "Boeing 767",
+       "overnight": true
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 353",
+       "from": "LHR",
+       "to": "GVA",
+       "dep": "2027-05-18 08:55",
+       "arr": "2027-05-18 11:35",
+       "duration": 100,
+       "airplane": "Airbus A320neo",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LX",
+      "UA"
+     ],
+     "primary": "UA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+    },
+    {
+     "price": 911,
+     "total_duration": 765,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "ZRH",
+       "name": "Zurich Airport",
+       "duration": 185,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 7",
+       "from": "ORD",
+       "to": "ZRH",
+       "dep": "2027-05-17 14:20",
+       "arr": "2027-05-18 06:10",
+       "duration": 530,
+       "airplane": "Airbus A340",
+       "overnight": true
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 2804",
+       "from": "ZRH",
+       "to": "GVA",
+       "dep": "2027-05-18 09:15",
+       "arr": "2027-05-18 10:05",
+       "duration": 50,
+       "airplane": "Airbus A320neo",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LX"
+     ],
+     "primary": "LX",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+    },
+    {
+     "price": 911,
+     "total_duration": 675,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "ZRH",
+       "name": "Zurich Airport",
+       "duration": 90,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 3",
+       "from": "ORD",
+       "to": "ZRH",
+       "dep": "2027-05-17 15:50",
+       "arr": "2027-05-18 07:45",
+       "duration": 535,
+       "airplane": "Boeing 767",
+       "overnight": true
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 2804",
+       "from": "ZRH",
+       "to": "GVA",
+       "dep": "2027-05-18 09:15",
+       "arr": "2027-05-18 10:05",
+       "duration": 50,
+       "airplane": "Airbus A320neo",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LX",
+      "UA"
+     ],
+     "primary": "UA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+    },
+    {
+     "price": 914,
+     "total_duration": 695,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "MUC",
+       "name": "Munich International Airport",
+       "duration": 110,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 435",
+       "from": "ORD",
+       "to": "MUC",
+       "dep": "2027-05-17 21:40",
+       "arr": "2027-05-18 13:10",
+       "duration": 510,
+       "airplane": "Airbus A350",
+       "overnight": true
+      },
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 2386",
+       "from": "MUC",
+       "to": "GVA",
+       "dep": "2027-05-18 15:00",
+       "arr": "2027-05-18 16:15",
+       "duration": 75,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LH"
+     ],
+     "primary": "LH",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+    },
+    {
+     "price": 925,
+     "total_duration": 670,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "FRA",
+       "name": "Frankfurt Airport",
+       "duration": 100,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 431",
+       "from": "ORD",
+       "to": "FRA",
+       "dep": "2027-05-17 16:05",
+       "arr": "2027-05-18 07:25",
+       "duration": 500,
+       "airplane": "Boeing 747",
+       "overnight": true
+      },
+      {
+       "airline": "Lufthansa",
+       "code": "LH",
+       "flight_number": "LH 1214",
+       "from": "FRA",
+       "to": "GVA",
+       "dep": "2027-05-18 09:05",
+       "arr": "2027-05-18 10:15",
+       "duration": 70,
+       "airplane": "Airbus A320neo",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LH"
+     ],
+     "primary": "LH",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+    },
+    {
+     "price": 933,
+     "total_duration": 645,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "ZRH",
+       "name": "Zurich Airport",
+       "duration": 65,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9",
+       "from": "ORD",
+       "to": "ZRH",
+       "dep": "2027-05-17 19:05",
+       "arr": "2027-05-18 10:50",
+       "duration": 525,
+       "airplane": "Boeing 777",
+       "overnight": true
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 2824",
+       "from": "ZRH",
+       "to": "GVA",
+       "dep": "2027-05-18 11:55",
+       "arr": "2027-05-18 12:50",
+       "duration": 55,
+       "airplane": "Airbus A220-300 Passenger",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LX"
+     ],
+     "primary": "LX",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+    },
+    {
+     "price": 933,
+     "total_duration": 1195,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "VIE",
+       "name": "Vienna International Airport",
+       "duration": 565,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Austrian",
+       "code": "OS",
+       "flight_number": "OS 46",
+       "from": "ORD",
+       "to": "VIE",
+       "dep": "2027-05-17 16:20",
+       "arr": "2027-05-18 08:15",
+       "duration": 535,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "Austrian",
+       "code": "OS",
+       "flight_number": "OS 155",
+       "from": "VIE",
+       "to": "GVA",
+       "dep": "2027-05-18 17:40",
+       "arr": "2027-05-18 19:15",
+       "duration": 95,
+       "airplane": "Airbus A220-300 Passenger",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "OS"
+     ],
+     "primary": "OS",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/OS.png"
+    },
+    {
+     "price": 933,
+     "total_duration": 675,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "ZRH",
+       "name": "Zurich Airport",
+       "duration": 85,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 7",
+       "from": "ORD",
+       "to": "ZRH",
+       "dep": "2027-05-17 14:20",
+       "arr": "2027-05-18 06:10",
+       "duration": 530,
+       "airplane": "Airbus A340",
+       "overnight": true
+      },
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 2802",
+       "from": "ZRH",
+       "to": "GVA",
+       "dep": "2027-05-18 07:35",
+       "arr": "2027-05-18 08:35",
+       "duration": 60,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LX"
+     ],
+     "primary": "LX",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+    },
+    {
+     "price": 954,
+     "total_duration": 760,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "CDG",
+       "name": "A\u00e9roport de Paris-Charles de Gaulle",
+       "duration": 190,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Air France",
+       "code": "AF",
+       "flight_number": "AF 67",
+       "from": "ORD",
+       "to": "CDG",
+       "dep": "2027-05-17 18:10",
+       "arr": "2027-05-18 09:25",
+       "duration": 495,
+       "airplane": "Airbus A350",
+       "overnight": true
+      },
+      {
+       "airline": "Air France",
+       "code": "AF",
+       "flight_number": "AF 1442",
+       "from": "CDG",
+       "to": "GVA",
+       "dep": "2027-05-18 12:35",
+       "arr": "2027-05-18 13:50",
+       "duration": 75,
+       "airplane": "Airbus A220-300 Passenger",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "AF"
+     ],
+     "primary": "AF",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png"
+    },
+    {
+     "price": 955,
+     "total_duration": 730,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 150,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 98",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 23:00",
+       "arr": "2027-05-18 12:50",
+       "duration": 470,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 752",
+       "from": "LHR",
+       "to": "GVA",
+       "dep": "2027-05-18 15:20",
+       "arr": "2027-05-18 18:10",
+       "duration": 110,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "AA",
+      "BA"
+     ],
+     "primary": "AA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+    },
+    {
+     "price": 958,
+     "total_duration": 680,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "AMS",
+       "name": "Amsterdam Airport Schiphol",
+       "duration": 125,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "KLM",
+       "code": "KL",
+       "flight_number": "KL 612",
+       "from": "ORD",
+       "to": "AMS",
+       "dep": "2027-05-17 16:50",
+       "arr": "2027-05-18 07:35",
+       "duration": 465,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      },
+      {
+       "airline": "KLM",
+       "code": "KL",
+       "flight_number": "KL 1931",
+       "from": "AMS",
+       "to": "GVA",
+       "dep": "2027-05-18 09:40",
+       "arr": "2027-05-18 11:10",
+       "duration": 90,
+       "airplane": "Boeing 737",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "KL"
+     ],
+     "primary": "KL",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png"
+    },
+    {
+     "price": 969,
+     "total_duration": 725,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 130,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 298",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 19:25",
+       "arr": "2027-05-18 09:35",
+       "duration": 490,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      },
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 748",
+       "from": "LHR",
+       "to": "GVA",
+       "dep": "2027-05-18 11:45",
+       "arr": "2027-05-18 14:30",
+       "duration": 105,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "BA"
+     ],
+     "primary": "BA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+    },
+    {
+     "price": 985,
+     "total_duration": 700,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 115,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 296",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 22:00",
+       "arr": "2027-05-18 12:00",
+       "duration": 480,
+       "airplane": "Boeing 777",
+       "overnight": true
+      },
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 750",
+       "from": "LHR",
+       "to": "GVA",
+       "dep": "2027-05-18 13:55",
+       "arr": "2027-05-18 16:40",
+       "duration": 105,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "BA"
+     ],
+     "primary": "BA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+    },
+    {
+     "price": 997,
+     "total_duration": 650,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "LHR",
+       "name": "Heathrow Airport",
+       "duration": 80,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 294",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 17:00",
+       "arr": "2027-05-18 06:50",
+       "duration": 470,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      },
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 744",
+       "from": "LHR",
+       "to": "GVA",
+       "dep": "2027-05-18 08:10",
+       "arr": "2027-05-18 10:50",
+       "duration": 100,
+       "airplane": "Airbus A320neo",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "BA"
+     ],
+     "primary": "BA",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+    },
+    {
+     "price": 1161,
+     "total_duration": 645,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "DUB",
+       "name": "Dublin Airport",
+       "duration": 65,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Aer Lingus",
+       "code": "EI",
+       "flight_number": "EI 122",
+       "from": "ORD",
+       "to": "DUB",
+       "dep": "2027-05-17 15:45",
+       "arr": "2027-05-18 05:10",
+       "duration": 445,
+       "airplane": "Airbus A330",
+       "overnight": true
+      },
+      {
+       "airline": "Aer Lingus",
+       "code": "EI",
+       "flight_number": "EI 680",
+       "from": "DUB",
+       "to": "GVA",
+       "dep": "2027-05-18 06:15",
+       "arr": "2027-05-18 09:30",
+       "duration": 135,
+       "airplane": "Airbus A320neo",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "EI"
+     ],
+     "primary": "EI",
+     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EI.png"
+    }
+   ],
+   "min": 791,
+   "by_airline": {
+    "LX": 791,
+    "UA": 904,
+    "LH": 914,
+    "OS": 933,
+    "AF": 954,
+    "AA": 955,
+    "KL": 958,
+    "BA": 969,
+    "EI": 1161
+   },
+   "insights": {
+    "lowest_price": 791,
+    "price_level": "typical",
+    "typical_price_range": [
+     770,
+     1200
+    ]
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTE3agcIARIDT1JEcgcIARIDR1ZBGh4SCjIwMjctMDUtMjRqBwgBEgNHVkFyBwgBEgNPUkRAAUgBcAGYAQE&tfu=EgIIAQ"
+  }
+ }
+}
