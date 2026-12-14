@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "17 12 * * *"   # once a day, ~6-7am Chicago time
   workflow_dispatch:          # "Run workflow" button for an on-demand refresh
+  push:                       # re-check prices when the trip settings or script change
+    branches: [main]
+    paths: ["trip.json", "scripts/**", ".github/workflows/**"]
 
 permissions:
   contents: write
