@@ -1,5 +1,421 @@
 [
  {
+  "id": "uk7omwdo",
+  "searched_at": "2026-12-14T00:51:46+00:00",
+  "query": {
+   "from": "ORD",
+   "to": "ZRH",
+   "depart": "2027-05-17",
+   "return": "2027-05-24",
+   "airlines": "any",
+   "hubs": false,
+   "req": "uk7omwdo",
+   "return_from": "ZRH"
+  },
+  "direct": {
+   "options": [
+    {
+     "price": 720,
+     "total_duration": 715,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "FRA",
+       "name": "Frankfurt Airport",
+       "duration": 145,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Condor",
+       "code": "DE",
+       "flight_number": "DE 2075",
+       "from": "ORD",
+       "to": "FRA",
+       "dep": "2027-05-17 20:20",
+       "arr": "2027-05-18 11:50",
+       "duration": 510,
+       "airplane": "Airbus A330-900neo",
+       "overnight": true
+      },
+      {
+       "airline": "Condor",
+       "code": "DE",
+       "flight_number": "DE 4414",
+       "from": "FRA",
+       "to": "ZRH",
+       "dep": "2027-05-18 14:15",
+       "arr": "2027-05-18 15:15",
+       "duration": 60,
+       "airplane": "Embraer 190",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "DE"
+     ],
+     "primary": "DE",
+     "via_partner": false
+    },
+    {
+     "price": 840,
+     "total_duration": 970,
+     "stops": 2,
+     "layovers": [
+      {
+       "id": "BOS",
+       "name": "Boston Logan International Airport",
+       "duration": 250,
+       "overnight": false
+      },
+      {
+       "id": "FRA",
+       "name": "Frankfurt Airport",
+       "duration": 75,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "JetBlue",
+       "code": "B6",
+       "flight_number": "B6 312",
+       "from": "ORD",
+       "to": "BOS",
+       "dep": "2027-05-17 08:50",
+       "arr": "2027-05-17 12:20",
+       "duration": 150,
+       "airplane": "Airbus A220-300 Passenger",
+       "overnight": false
+      },
+      {
+       "airline": "Condor",
+       "code": "DE",
+       "flight_number": "DE 2039",
+       "from": "BOS",
+       "to": "FRA",
+       "dep": "2027-05-17 16:30",
+       "arr": "2027-05-18 05:45",
+       "duration": 435,
+       "airplane": "Airbus A330-900neo",
+       "overnight": true
+      },
+      {
+       "airline": "Condor",
+       "code": "DE",
+       "flight_number": "DE 4412",
+       "from": "FRA",
+       "to": "ZRH",
+       "dep": "2027-05-18 07:00",
+       "arr": "2027-05-18 08:00",
+       "duration": 60,
+       "airplane": "Embraer 190",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "B6",
+      "DE"
+     ],
+     "primary": "B6",
+     "via_partner": false
+    },
+    {
+     "price": 880,
+     "total_duration": 860,
+     "stops": 2,
+     "layovers": [
+      {
+       "id": "JFK",
+       "name": "John F. Kennedy International Airport",
+       "duration": 121,
+       "overnight": false
+      },
+      {
+       "id": "FRA",
+       "name": "Frankfurt Airport",
+       "duration": 60,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 4469",
+       "from": "ORD",
+       "to": "JFK",
+       "dep": "2027-05-17 10:40",
+       "arr": "2027-05-17 14:19",
+       "duration": 159,
+       "airplane": "Embraer 175",
+       "overnight": false
+      },
+      {
+       "airline": "Condor",
+       "code": "DE",
+       "flight_number": "DE 2017",
+       "from": "JFK",
+       "to": "FRA",
+       "dep": "2027-05-17 16:20",
+       "arr": "2027-05-18 06:00",
+       "duration": 460,
+       "airplane": "Airbus A330-900neo",
+       "overnight": true
+      },
+      {
+       "airline": "Condor",
+       "code": "DE",
+       "flight_number": "DE 4412",
+       "from": "FRA",
+       "to": "ZRH",
+       "dep": "2027-05-18 07:00",
+       "arr": "2027-05-18 08:00",
+       "duration": 60,
+       "airplane": "Embraer 190",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "AA",
+      "DE"
+     ],
+     "primary": "AA",
+     "via_partner": false
+    },
+    {
+     "price": 1091,
+     "total_duration": 915,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "IST",
+       "name": "Istanbul Airport",
+       "duration": 105,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Turkish Airlines",
+       "code": "TK",
+       "flight_number": "TK 186",
+       "from": "ORD",
+       "to": "IST",
+       "dep": "2027-05-17 11:20",
+       "arr": "2027-05-18 05:45",
+       "duration": 625,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "Turkish Airlines",
+       "code": "TK",
+       "flight_number": "TK 1907",
+       "from": "IST",
+       "to": "ZRH",
+       "dep": "2027-05-18 07:30",
+       "arr": "2027-05-18 09:35",
+       "duration": 185,
+       "airplane": "Airbus A321neo",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "TK"
+     ],
+     "primary": "TK",
+     "via_partner": false
+    },
+    {
+     "price": 1118,
+     "total_duration": 710,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "DUB",
+       "name": "Dublin Airport",
+       "duration": 120,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Aer Lingus",
+       "code": "EI",
+       "flight_number": "EI 122",
+       "from": "ORD",
+       "to": "DUB",
+       "dep": "2027-05-17 15:45",
+       "arr": "2027-05-18 05:10",
+       "duration": 445,
+       "airplane": "Airbus A330",
+       "overnight": true
+      },
+      {
+       "airline": "Aer Lingus",
+       "code": "EI",
+       "flight_number": "EI 342",
+       "from": "DUB",
+       "to": "ZRH",
+       "dep": "2027-05-18 07:10",
+       "arr": "2027-05-18 10:35",
+       "duration": 145,
+       "airplane": "Airbus A320",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "EI"
+     ],
+     "primary": "EI",
+     "via_partner": false
+    },
+    {
+     "price": 1178,
+     "total_duration": 640,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "KEF",
+       "name": "Keflav\u00edk International Airport",
+       "duration": 40,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Icelandair",
+       "code": "FI",
+       "flight_number": "FI 852",
+       "from": "ORD",
+       "to": "KEF",
+       "dep": "2027-05-17 19:25",
+       "arr": "2027-05-18 06:40",
+       "duration": 375,
+       "airplane": "Boeing 737MAX 8 Passenger",
+       "overnight": true
+      },
+      {
+       "airline": "Icelandair",
+       "code": "FI",
+       "flight_number": "FI 568",
+       "from": "KEF",
+       "to": "ZRH",
+       "dep": "2027-05-18 07:20",
+       "arr": "2027-05-18 13:05",
+       "duration": 225,
+       "airplane": "Boeing 737MAX 8 Passenger",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "FI"
+     ],
+     "primary": "FI",
+     "via_partner": false
+    },
+    {
+     "price": 1379,
+     "total_duration": 535,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 3",
+       "from": "ORD",
+       "to": "ZRH",
+       "dep": "2027-05-17 15:50",
+       "arr": "2027-05-18 07:45",
+       "duration": 535,
+       "airplane": "Boeing 767",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "UA"
+     ],
+     "primary": "UA",
+     "via_partner": false
+    },
+    {
+     "price": 1379,
+     "total_duration": 525,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 9",
+       "from": "ORD",
+       "to": "ZRH",
+       "dep": "2027-05-17 19:05",
+       "arr": "2027-05-18 10:50",
+       "duration": 525,
+       "airplane": "Boeing 777",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "LX"
+     ],
+     "primary": "LX",
+     "via_partner": false
+    },
+    {
+     "price": 1379,
+     "total_duration": 530,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "SWISS",
+       "code": "LX",
+       "flight_number": "LX 7",
+       "from": "ORD",
+       "to": "ZRH",
+       "dep": "2027-05-17 14:20",
+       "arr": "2027-05-18 06:10",
+       "duration": 530,
+       "airplane": "Airbus A340",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "LX"
+     ],
+     "primary": "LX",
+     "via_partner": false
+    }
+   ],
+   "min": 720,
+   "by_airline": {
+    "DE": 720,
+    "B6": 840,
+    "AA": 880,
+    "TK": 1091,
+    "EI": 1118,
+    "FI": 1178,
+    "UA": 1379,
+    "LX": 1379
+   },
+   "insights": {
+    "lowest_price": 720,
+    "price_level": "low",
+    "typical_price_range": [
+     830,
+     1350
+    ]
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTE3agcIARIDT1JEcgcIARIDWlJIGh4SCjIwMjctMDUtMjRqBwgBEgNaUkhyBwgBEgNPUkRAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  "searches_used": 1
+ },
+ {
   "id": "2",
   "searched_at": "2026-12-14T00:49:47+00:00",
   "query": {
