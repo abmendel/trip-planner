@@ -1,0 +1,518 @@
+{
+ "fetched_at": "2026-12-14T00:40:56+00:00",
+ "origin": "ORD",
+ "destination": "GVA",
+ "return_from": "GVA",
+ "outbound_date": "2027-05-17",
+ "return_date": "2027-05-24",
+ "hubs": [
+  "LHR",
+  "DUB",
+  "CDG",
+  "AMS",
+  "LIS"
+ ],
+ "every_days": 7,
+ "results": [
+  {
+   "hub": "CDG",
+   "total": 990,
+   "transatlantic": {
+    "price": 780,
+    "total_duration": 755,
+    "stops": 1,
+    "layovers": [
+     {
+      "id": "FRA",
+      "name": "Frankfurt Airport",
+      "duration": 165,
+      "overnight": false
+     }
+    ],
+    "segments": [
+     {
+      "airline": "Condor",
+      "code": "DE",
+      "flight_number": "DE 2075",
+      "from": "ORD",
+      "to": "FRA",
+      "dep": "2027-05-17 20:20",
+      "arr": "2027-05-18 11:50",
+      "duration": 510,
+      "airplane": "Airbus A330-900neo",
+      "overnight": true
+     },
+     {
+      "airline": "Condor",
+      "code": "DE",
+      "flight_number": "DE 4304",
+      "from": "FRA",
+      "to": "CDG",
+      "dep": "2027-05-18 14:35",
+      "arr": "2027-05-18 15:55",
+      "duration": 80,
+      "airplane": "Airbus A320neo",
+      "overnight": false
+     }
+    ],
+    "carriers": [
+     "DE"
+    ],
+    "primary": "DE",
+    "via_partner": false
+   },
+   "onward": {
+    "price": 108,
+    "total_duration": 70,
+    "stops": 0,
+    "layovers": [],
+    "segments": [
+     {
+      "airline": "Air France",
+      "code": "AF",
+      "flight_number": "AF 1242",
+      "from": "CDG",
+      "to": "GVA",
+      "dep": "2027-05-18 20:45",
+      "arr": "2027-05-18 21:55",
+      "duration": 70,
+      "airplane": "Airbus A220-300 Passenger",
+      "overnight": false
+     }
+    ],
+    "carriers": [
+     "AF"
+    ],
+    "primary": "AF",
+    "via_partner": false
+   },
+   "back": {
+    "price": 102,
+    "total_duration": 80,
+    "stops": 0,
+    "layovers": [],
+    "segments": [
+     {
+      "airline": "Air France",
+      "code": "AF",
+      "flight_number": "AF 1443",
+      "from": "GVA",
+      "to": "CDG",
+      "dep": "2027-05-23 14:40",
+      "arr": "2027-05-23 16:00",
+      "duration": 80,
+      "airplane": "Airbus A220-300 Passenger",
+      "overnight": false
+     }
+    ],
+    "carriers": [
+     "AF"
+    ],
+    "primary": "AF",
+    "via_partner": false
+   },
+   "transfer_minutes": 290,
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTE3agcIARIDT1JEcgcIARIDQ0RHGh4SCjIwMjctMDUtMjRqBwgBEgNDREdyBwgBEgNPUkRAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  {
+   "hub": "DUB",
+   "total": 1071,
+   "transatlantic": {
+    "price": 819,
+    "total_duration": 450,
+    "stops": 0,
+    "layovers": [],
+    "segments": [
+     {
+      "airline": "United",
+      "code": "UA",
+      "flight_number": "UA 980",
+      "from": "ORD",
+      "to": "DUB",
+      "dep": "2027-05-17 20:15",
+      "arr": "2027-05-18 09:45",
+      "duration": 450,
+      "airplane": "Boeing 787",
+      "overnight": true
+     }
+    ],
+    "carriers": [
+     "UA"
+    ],
+    "primary": "UA",
+    "via_partner": false
+   },
+   "onward": {
+    "price": 128,
+    "total_duration": 250,
+    "stops": 1,
+    "layovers": [
+     {
+      "id": "AMS",
+      "name": "Amsterdam Airport Schiphol",
+      "duration": 65,
+      "overnight": false
+     }
+    ],
+    "segments": [
+     {
+      "airline": "KLM",
+      "code": "KL",
+      "flight_number": "KL 1140",
+      "from": "DUB",
+      "to": "AMS",
+      "dep": "2027-05-18 13:25",
+      "arr": "2027-05-18 16:00",
+      "duration": 95,
+      "airplane": "Embraer 195 E2",
+      "overnight": false
+     },
+     {
+      "airline": "KLM",
+      "code": "KL",
+      "flight_number": "KL 1937",
+      "from": "AMS",
+      "to": "GVA",
+      "dep": "2027-05-18 17:05",
+      "arr": "2027-05-18 18:35",
+      "duration": 90,
+      "airplane": "Embraer 190",
+      "overnight": false
+     }
+    ],
+    "carriers": [
+     "KL"
+    ],
+    "primary": "KL",
+    "via_partner": false
+   },
+   "back": {
+    "price": 124,
+    "total_duration": 275,
+    "stops": 1,
+    "layovers": [
+     {
+      "id": "AMS",
+      "name": "Amsterdam Airport Schiphol",
+      "duration": 75,
+      "overnight": false
+     }
+    ],
+    "segments": [
+     {
+      "airline": "KLM",
+      "code": "KL",
+      "flight_number": "KL 1930",
+      "from": "GVA",
+      "to": "AMS",
+      "dep": "2027-05-23 09:05",
+      "arr": "2027-05-23 10:45",
+      "duration": 100,
+      "airplane": "Embraer 190",
+      "overnight": false
+     },
+     {
+      "airline": "KLM",
+      "code": "KL",
+      "flight_number": "KL 1139",
+      "from": "AMS",
+      "to": "DUB",
+      "dep": "2027-05-23 12:00",
+      "arr": "2027-05-23 12:40",
+      "duration": 100,
+      "airplane": "Boeing 737",
+      "overnight": false
+     }
+    ],
+    "carriers": [
+     "KL"
+    ],
+    "primary": "KL",
+    "via_partner": false
+   },
+   "transfer_minutes": 220,
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTE3agcIARIDT1JEcgcIARIDRFVCGh4SCjIwMjctMDUtMjRqBwgBEgNEVUJyBwgBEgNPUkRAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  {
+   "hub": "LHR",
+   "total": 1163,
+   "transatlantic": {
+    "price": 961,
+    "total_duration": 500,
+    "stops": 0,
+    "layovers": [],
+    "segments": [
+     {
+      "airline": "United",
+      "code": "UA",
+      "flight_number": "UA 938",
+      "from": "ORD",
+      "to": "LHR",
+      "dep": "2027-05-17 21:35",
+      "arr": "2027-05-18 11:55",
+      "duration": 500,
+      "airplane": "Boeing 767",
+      "overnight": true
+     }
+    ],
+    "carriers": [
+     "UA"
+    ],
+    "primary": "UA",
+    "via_partner": false
+   },
+   "onward": {
+    "price": 91,
+    "total_duration": 100,
+    "stops": 0,
+    "layovers": [],
+    "segments": [
+     {
+      "airline": "SWISS",
+      "code": "LX",
+      "flight_number": "LX 349",
+      "from": "LHR",
+      "to": "GVA",
+      "dep": "2027-05-18 17:15",
+      "arr": "2027-05-18 19:55",
+      "duration": 100,
+      "airplane": "Airbus A320neo",
+      "overnight": false
+     }
+    ],
+    "carriers": [
+     "LX"
+    ],
+    "primary": "LX",
+    "via_partner": false
+   },
+   "back": {
+    "price": 111,
+    "total_duration": 105,
+    "stops": 0,
+    "layovers": [],
+    "segments": [
+     {
+      "airline": "SWISS",
+      "code": "LX",
+      "flight_number": "LX 354",
+      "from": "GVA",
+      "to": "LHR",
+      "dep": "2027-05-23 12:55",
+      "arr": "2027-05-23 13:40",
+      "duration": 105,
+      "airplane": "Airbus A320neo",
+      "overnight": false
+     }
+    ],
+    "carriers": [
+     "LX"
+    ],
+    "primary": "LX",
+    "via_partner": false
+   },
+   "transfer_minutes": 320,
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTE3agcIARIDT1JEcgcIARIDTEhSGh4SCjIwMjctMDUtMjRqBwgBEgNMSFJyBwgBEgNPUkRAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  {
+   "hub": "AMS",
+   "total": 1244,
+   "transatlantic": {
+    "price": 1068,
+    "total_duration": 1050,
+    "stops": 1,
+    "layovers": [
+     {
+      "id": "BOS",
+      "name": "Boston Logan International Airport",
+      "duration": 465,
+      "overnight": false
+     }
+    ],
+    "segments": [
+     {
+      "airline": "JetBlue",
+      "code": "B6",
+      "flight_number": "B6 312",
+      "from": "ORD",
+      "to": "BOS",
+      "dep": "2027-05-17 08:50",
+      "arr": "2027-05-17 12:20",
+      "duration": 150,
+      "airplane": "Airbus A220-300 Passenger",
+      "overnight": false
+     },
+     {
+      "airline": "JetBlue",
+      "code": "B6",
+      "flight_number": "B6 31",
+      "from": "BOS",
+      "to": "AMS",
+      "dep": "2027-05-17 20:05",
+      "arr": "2027-05-18 09:20",
+      "duration": 435,
+      "airplane": "Airbus A321neo",
+      "overnight": true
+     }
+    ],
+    "carriers": [
+     "B6"
+    ],
+    "primary": "B6",
+    "via_partner": false
+   },
+   "onward": {
+    "price": 117,
+    "total_duration": 90,
+    "stops": 0,
+    "layovers": [],
+    "segments": [
+     {
+      "airline": "easyJet",
+      "code": "U2",
+      "flight_number": "U2 1518",
+      "from": "AMS",
+      "to": "GVA",
+      "dep": "2027-05-18 16:05",
+      "arr": "2027-05-18 17:35",
+      "duration": 90,
+      "airplane": "Airbus A320",
+      "overnight": false
+     }
+    ],
+    "carriers": [
+     "U2"
+    ],
+    "primary": "U2",
+    "via_partner": false
+   },
+   "back": {
+    "price": 59,
+    "total_duration": 105,
+    "stops": 0,
+    "layovers": [],
+    "segments": [
+     {
+      "airline": "easyJet",
+      "code": "U2",
+      "flight_number": "U2 1517",
+      "from": "GVA",
+      "to": "AMS",
+      "dep": "2027-05-23 14:00",
+      "arr": "2027-05-23 15:45",
+      "duration": 105,
+      "airplane": "Airbus A320",
+      "overnight": false
+     }
+    ],
+    "carriers": [
+     "U2"
+    ],
+    "primary": "U2",
+    "via_partner": false
+   },
+   "transfer_minutes": 405,
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTE3agcIARIDT1JEcgcIARIDQU1TGh4SCjIwMjctMDUtMjRqBwgBEgNBTVNyBwgBEgNPUkRAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  {
+   "hub": "LIS",
+   "total": 1267,
+   "transatlantic": {
+    "price": 1137,
+    "total_duration": 995,
+    "stops": 1,
+    "layovers": [
+     {
+      "id": "IST",
+      "name": "Istanbul Airport",
+      "duration": 70,
+      "overnight": false
+     }
+    ],
+    "segments": [
+     {
+      "airline": "Turkish Airlines",
+      "code": "TK",
+      "flight_number": "TK 186",
+      "from": "ORD",
+      "to": "IST",
+      "dep": "2027-05-17 11:20",
+      "arr": "2027-05-18 05:45",
+      "duration": 625,
+      "airplane": "Boeing 787",
+      "overnight": true
+     },
+     {
+      "airline": "Turkish Airlines",
+      "code": "TK",
+      "flight_number": "TK 1755",
+      "from": "IST",
+      "to": "LIS",
+      "dep": "2027-05-18 06:55",
+      "arr": "2027-05-18 09:55",
+      "duration": 300,
+      "airplane": "Airbus A321neo",
+      "overnight": false
+     }
+    ],
+    "carriers": [
+     "TK"
+    ],
+    "primary": "TK",
+    "via_partner": false
+   },
+   "onward": {
+    "price": 65,
+    "total_duration": 145,
+    "stops": 0,
+    "layovers": [],
+    "segments": [
+     {
+      "airline": "SWISS",
+      "code": "LX",
+      "flight_number": "LX 2093",
+      "from": "LIS",
+      "to": "GVA",
+      "dep": "2027-05-18 14:30",
+      "arr": "2027-05-18 17:55",
+      "duration": 145,
+      "airplane": "Airbus A220-300 Passenger",
+      "overnight": false
+     }
+    ],
+    "carriers": [
+     "LX"
+    ],
+    "primary": "LX",
+    "via_partner": false
+   },
+   "back": {
+    "price": 65,
+    "total_duration": 160,
+    "stops": 0,
+    "layovers": [],
+    "segments": [
+     {
+      "airline": "easyJet",
+      "code": "U2",
+      "flight_number": "U2 1461",
+      "from": "GVA",
+      "to": "LIS",
+      "dep": "2027-05-23 06:30",
+      "arr": "2027-05-23 08:10",
+      "duration": 160,
+      "airplane": "Airbus A320",
+      "overnight": false
+     }
+    ],
+    "carriers": [
+     "U2"
+    ],
+    "primary": "U2",
+    "via_partner": false
+   },
+   "transfer_minutes": 275,
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTE3agcIARIDT1JEcgcIARIDTElTGh4SCjIwMjctMDUtMjRqBwgBEgNMSVNyBwgBEgNPUkRAAUgBcAGYAQE&tfu=EgIIAQ"
+  }
+ ]
+}

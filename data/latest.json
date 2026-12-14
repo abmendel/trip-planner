@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T00:25:12+00:00",
+ "fetched_at": "2026-12-14T00:40:56+00:00",
  "searches": {
   "rt_gva": {
    "options": [
@@ -45,8 +45,7 @@
       "LX"
      ],
      "primary": "UA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+     "via_partner": true
     },
     {
      "price": 952,
@@ -91,8 +90,7 @@
       "UA"
      ],
      "primary": "UA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+     "via_partner": false
     },
     {
      "price": 954,
@@ -136,8 +134,7 @@
       "AF"
      ],
      "primary": "DL",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png"
+     "via_partner": true
     },
     {
      "price": 955,
@@ -182,8 +179,7 @@
       "BA"
      ],
      "primary": "AA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+     "via_partner": false
     },
     {
      "price": 955,
@@ -228,8 +224,7 @@
       "BA"
      ],
      "primary": "AA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+     "via_partner": false
     },
     {
      "price": 955,
@@ -274,8 +269,7 @@
       "BA"
      ],
      "primary": "AA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+     "via_partner": false
     },
     {
      "price": 958,
@@ -319,8 +313,7 @@
       "KL"
      ],
      "primary": "DL",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png"
+     "via_partner": true
     },
     {
      "price": 966,
@@ -365,8 +358,7 @@
       "UA"
      ],
      "primary": "UA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+     "via_partner": false
     },
     {
      "price": 966,
@@ -410,8 +402,7 @@
       "LH"
      ],
      "primary": "UA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+     "via_partner": true
     },
     {
      "price": 966,
@@ -455,8 +446,7 @@
       "LH"
      ],
      "primary": "UA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+     "via_partner": true
     },
     {
      "price": 985,
@@ -500,8 +490,7 @@
       "BA"
      ],
      "primary": "AA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+     "via_partner": true
     },
     {
      "price": 997,
@@ -545,8 +534,7 @@
       "BA"
      ],
      "primary": "AA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+     "via_partner": true
     }
    ],
    "min": 952,
@@ -606,8 +594,7 @@
       "KL"
      ],
      "primary": "DL",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png"
+     "via_partner": true
     },
     {
      "price": 1216,
@@ -651,8 +638,7 @@
       "LH"
      ],
      "primary": "UA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+     "via_partner": true
     },
     {
      "price": 1237,
@@ -696,8 +682,7 @@
       "BA"
      ],
      "primary": "AA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+     "via_partner": true
     },
     {
      "price": 1237,
@@ -741,8 +726,7 @@
       "BA"
      ],
      "primary": "AA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+     "via_partner": true
     },
     {
      "price": 1407,
@@ -786,8 +770,7 @@
       "BA"
      ],
      "primary": "AA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+     "via_partner": true
     },
     {
      "price": 1420,
@@ -831,8 +814,7 @@
       "UA"
      ],
      "primary": "UA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png"
+     "via_partner": false
     },
     {
      "price": 1672,
@@ -876,8 +858,7 @@
       "UA"
      ],
      "primary": "UA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png"
+     "via_partner": false
     }
    ],
    "min": 1213,
@@ -918,8 +899,7 @@
       "UA"
      ],
      "primary": "UA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png"
+     "via_partner": false
     },
     {
      "price": 1218,
@@ -963,8 +943,7 @@
       "DL"
      ],
      "primary": "DL",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png"
+     "via_partner": false
     },
     {
      "price": 1220,
@@ -1008,8 +987,7 @@
       "LH"
      ],
      "primary": "UA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+     "via_partner": true
     },
     {
      "price": 1231,
@@ -1053,8 +1031,7 @@
       "LH"
      ],
      "primary": "UA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+     "via_partner": true
     },
     {
      "price": 1235,
@@ -1098,8 +1075,7 @@
       "AA"
      ],
      "primary": "AA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png"
+     "via_partner": false
     },
     {
      "price": 1235,
@@ -1143,8 +1119,7 @@
       "AA"
      ],
      "primary": "AA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png"
+     "via_partner": false
     },
     {
      "price": 1272,
@@ -1188,8 +1163,7 @@
       "UA"
      ],
      "primary": "UA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png"
+     "via_partner": false
     },
     {
      "price": 1283,
@@ -1233,8 +1207,7 @@
       "DL"
      ],
      "primary": "DL",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png"
+     "via_partner": false
     }
    ],
    "min": 1212,
@@ -1249,545 +1222,6 @@
     "typical_price_range": null
    },
    "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoqEgoyMDI3LTA1LTE3MgJBQTICVUEyAkRMagcIARIDT1JEcgcIARIDTVhQGioSCjIwMjctMDUtMjQyAkFBMgJVQTICRExqBwgBEgNHVkFyBwgBEgNPUkRAAUgBcAGYAQM&tfu=EgIIAQ"
-  },
-  "rt_mxp": {
-   "options": [
-    {
-     "price": 1460,
-     "total_duration": 535,
-     "stops": 0,
-     "layovers": [],
-     "segments": [
-      {
-       "airline": "United",
-       "code": "UA",
-       "flight_number": "UA 416",
-       "from": "ORD",
-       "to": "MXP",
-       "dep": "2027-05-17 21:25",
-       "arr": "2027-05-18 13:20",
-       "duration": 535,
-       "airplane": "Boeing 787-10",
-       "overnight": true
-      }
-     ],
-     "carriers": [
-      "UA"
-     ],
-     "primary": "UA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png"
-    },
-    {
-     "price": 1464,
-     "total_duration": 715,
-     "stops": 1,
-     "layovers": [
-      {
-       "id": "YUL",
-       "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
-       "duration": 120,
-       "overnight": false
-      }
-     ],
-     "segments": [
-      {
-       "airline": "Air Canada",
-       "code": "AC",
-       "flight_number": "AC 8482",
-       "from": "ORD",
-       "to": "YUL",
-       "dep": "2027-05-17 15:15",
-       "arr": "2027-05-17 18:30",
-       "duration": 135,
-       "airplane": "Embraer 175",
-       "overnight": false
-      },
-      {
-       "airline": "Air Canada",
-       "code": "AC",
-       "flight_number": "AC 894",
-       "from": "YUL",
-       "to": "MXP",
-       "dep": "2027-05-17 20:30",
-       "arr": "2027-05-18 10:10",
-       "duration": 460,
-       "airplane": "Airbus A330",
-       "overnight": true
-      }
-     ],
-     "carriers": [
-      "AC"
-     ],
-     "primary": "UA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png"
-    },
-    {
-     "price": 1468,
-     "total_duration": 715,
-     "stops": 1,
-     "layovers": [
-      {
-       "id": "MUC",
-       "name": "Munich International Airport",
-       "duration": 135,
-       "overnight": false
-      }
-     ],
-     "segments": [
-      {
-       "airline": "Lufthansa",
-       "code": "LH",
-       "flight_number": "LH 435",
-       "from": "ORD",
-       "to": "MUC",
-       "dep": "2027-05-17 21:40",
-       "arr": "2027-05-18 13:10",
-       "duration": 510,
-       "airplane": "Airbus A350",
-       "overnight": true
-      },
-      {
-       "airline": "Lufthansa",
-       "code": "LH",
-       "flight_number": "LH 1856",
-       "from": "MUC",
-       "to": "MXP",
-       "dep": "2027-05-18 15:25",
-       "arr": "2027-05-18 16:35",
-       "duration": 70,
-       "airplane": "Airbus A319",
-       "overnight": false
-      }
-     ],
-     "carriers": [
-      "LH"
-     ],
-     "primary": "UA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
-    },
-    {
-     "price": 1472,
-     "total_duration": 709,
-     "stops": 1,
-     "layovers": [
-      {
-       "id": "PHL",
-       "name": "Philadelphia International Airport",
-       "duration": 92,
-       "overnight": false
-      }
-     ],
-     "segments": [
-      {
-       "airline": "American",
-       "code": "AA",
-       "flight_number": "AA 606",
-       "from": "ORD",
-       "to": "PHL",
-       "dep": "2027-05-17 15:16",
-       "arr": "2027-05-17 18:33",
-       "duration": 137,
-       "airplane": "Boeing 737",
-       "overnight": false
-      },
-      {
-       "airline": "American",
-       "code": "AA",
-       "flight_number": "AA 298",
-       "from": "PHL",
-       "to": "MXP",
-       "dep": "2027-05-17 20:05",
-       "arr": "2027-05-18 10:05",
-       "duration": 480,
-       "airplane": "Boeing 787",
-       "overnight": true
-      }
-     ],
-     "carriers": [
-      "AA"
-     ],
-     "primary": "AA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png"
-    },
-    {
-     "price": 1472,
-     "total_duration": 815,
-     "stops": 1,
-     "layovers": [
-      {
-       "id": "CDG",
-       "name": "A\u00e9roport de Paris-Charles de Gaulle",
-       "duration": 230,
-       "overnight": false
-      }
-     ],
-     "segments": [
-      {
-       "airline": "Air France",
-       "code": "AF",
-       "flight_number": "AF 67",
-       "from": "ORD",
-       "to": "CDG",
-       "dep": "2027-05-17 18:10",
-       "arr": "2027-05-18 09:25",
-       "duration": 495,
-       "airplane": "Airbus A350",
-       "overnight": true
-      },
-      {
-       "airline": "Air France",
-       "code": "AF",
-       "flight_number": "AF 1230",
-       "from": "CDG",
-       "to": "MXP",
-       "dep": "2027-05-18 13:15",
-       "arr": "2027-05-18 14:45",
-       "duration": 90,
-       "airplane": "Airbus A220-300 Passenger",
-       "overnight": false
-      }
-     ],
-     "carriers": [
-      "AF"
-     ],
-     "primary": "DL",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png"
-    },
-    {
-     "price": 1479,
-     "total_duration": 670,
-     "stops": 1,
-     "layovers": [
-      {
-       "id": "FRA",
-       "name": "Frankfurt Airport",
-       "duration": 90,
-       "overnight": false
-      }
-     ],
-     "segments": [
-      {
-       "airline": "Lufthansa",
-       "code": "LH",
-       "flight_number": "LH 431",
-       "from": "ORD",
-       "to": "FRA",
-       "dep": "2027-05-17 16:05",
-       "arr": "2027-05-18 07:25",
-       "duration": 500,
-       "airplane": "Boeing 747",
-       "overnight": true
-      },
-      {
-       "airline": "Lufthansa",
-       "code": "LH",
-       "flight_number": "LH 248",
-       "from": "FRA",
-       "to": "MXP",
-       "dep": "2027-05-18 08:55",
-       "arr": "2027-05-18 10:15",
-       "duration": 80,
-       "airplane": "Airbus A321",
-       "overnight": false
-      }
-     ],
-     "carriers": [
-      "LH"
-     ],
-     "primary": "UA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
-    },
-    {
-     "price": 1479,
-     "total_duration": 720,
-     "stops": 1,
-     "layovers": [
-      {
-       "id": "FRA",
-       "name": "Frankfurt Airport",
-       "duration": 135,
-       "overnight": false
-      }
-     ],
-     "segments": [
-      {
-       "airline": "United",
-       "code": "UA",
-       "flight_number": "UA 944",
-       "from": "ORD",
-       "to": "FRA",
-       "dep": "2027-05-17 15:15",
-       "arr": "2027-05-18 06:40",
-       "duration": 505,
-       "airplane": "Boeing 787-10",
-       "overnight": true
-      },
-      {
-       "airline": "Lufthansa",
-       "code": "LH",
-       "flight_number": "LH 248",
-       "from": "FRA",
-       "to": "MXP",
-       "dep": "2027-05-18 08:55",
-       "arr": "2027-05-18 10:15",
-       "duration": 80,
-       "airplane": "Airbus A321",
-       "overnight": false
-      }
-     ],
-     "carriers": [
-      "LH",
-      "UA"
-     ],
-     "primary": "UA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
-    },
-    {
-     "price": 1479,
-     "total_duration": 710,
-     "stops": 1,
-     "layovers": [
-      {
-       "id": "FRA",
-       "name": "Frankfurt Airport",
-       "duration": 115,
-       "overnight": false
-      }
-     ],
-     "segments": [
-      {
-       "airline": "Lufthansa",
-       "code": "LH",
-       "flight_number": "LH 433",
-       "from": "ORD",
-       "to": "FRA",
-       "dep": "2027-05-17 22:30",
-       "arr": "2027-05-18 14:05",
-       "duration": 515,
-       "airplane": "Boeing 787",
-       "overnight": true
-      },
-      {
-       "airline": "Lufthansa",
-       "code": "LH",
-       "flight_number": "LH 252",
-       "from": "FRA",
-       "to": "MXP",
-       "dep": "2027-05-18 16:00",
-       "arr": "2027-05-18 17:20",
-       "duration": 80,
-       "airplane": "Embraer 190",
-       "overnight": false
-      }
-     ],
-     "carriers": [
-      "LH"
-     ],
-     "primary": "UA",
-     "via_partner": true,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
-    },
-    {
-     "price": 1510,
-     "total_duration": 925,
-     "stops": 1,
-     "layovers": [
-      {
-       "id": "EWR",
-       "name": "Newark Liberty International Airport",
-       "duration": 305,
-       "overnight": false
-      }
-     ],
-     "segments": [
-      {
-       "airline": "United",
-       "code": "UA",
-       "flight_number": "UA 1511",
-       "from": "ORD",
-       "to": "EWR",
-       "dep": "2027-05-17 09:00",
-       "arr": "2027-05-17 12:15",
-       "duration": 135,
-       "airplane": "Boeing 737",
-       "overnight": false
-      },
-      {
-       "airline": "United",
-       "code": "UA",
-       "flight_number": "UA 19",
-       "from": "EWR",
-       "to": "MXP",
-       "dep": "2027-05-17 17:20",
-       "arr": "2027-05-18 07:25",
-       "duration": 485,
-       "airplane": "Boeing 787-10",
-       "overnight": true
-      }
-     ],
-     "carriers": [
-      "UA"
-     ],
-     "primary": "UA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png"
-    },
-    {
-     "price": 1520,
-     "total_duration": 675,
-     "stops": 1,
-     "layovers": [
-      {
-       "id": "EWR",
-       "name": "Newark Liberty International Airport",
-       "duration": 57,
-       "overnight": false
-      }
-     ],
-     "segments": [
-      {
-       "airline": "United",
-       "code": "UA",
-       "flight_number": "UA 2414",
-       "from": "ORD",
-       "to": "EWR",
-       "dep": "2027-05-17 13:10",
-       "arr": "2027-05-17 16:23",
-       "duration": 133,
-       "airplane": "Boeing 737",
-       "overnight": false
-      },
-      {
-       "airline": "United",
-       "code": "UA",
-       "flight_number": "UA 19",
-       "from": "EWR",
-       "to": "MXP",
-       "dep": "2027-05-17 17:20",
-       "arr": "2027-05-18 07:25",
-       "duration": 485,
-       "airplane": "Boeing 787-10",
-       "overnight": true
-      }
-     ],
-     "carriers": [
-      "UA"
-     ],
-     "primary": "UA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png"
-    },
-    {
-     "price": 1539,
-     "total_duration": 735,
-     "stops": 1,
-     "layovers": [
-      {
-       "id": "BOS",
-       "name": "Boston Logan International Airport",
-       "duration": 134,
-       "overnight": false
-      }
-     ],
-     "segments": [
-      {
-       "airline": "Delta",
-       "code": "DL",
-       "flight_number": "DL 1818",
-       "from": "ORD",
-       "to": "BOS",
-       "dep": "2027-05-17 14:10",
-       "arr": "2027-05-17 17:41",
-       "duration": 151,
-       "airplane": "Airbus A319",
-       "overnight": false
-      },
-      {
-       "airline": "Delta",
-       "code": "DL",
-       "flight_number": "DL 268",
-       "from": "BOS",
-       "to": "MXP",
-       "dep": "2027-05-17 19:55",
-       "arr": "2027-05-18 09:25",
-       "duration": 450,
-       "airplane": "Airbus A330",
-       "overnight": true
-      }
-     ],
-     "carriers": [
-      "DL"
-     ],
-     "primary": "DL",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png"
-    },
-    {
-     "price": 1545,
-     "total_duration": 705,
-     "stops": 1,
-     "layovers": [
-      {
-       "id": "LHR",
-       "name": "Heathrow Airport",
-       "duration": 105,
-       "overnight": false
-      }
-     ],
-     "segments": [
-      {
-       "airline": "American",
-       "code": "AA",
-       "flight_number": "AA 98",
-       "from": "ORD",
-       "to": "LHR",
-       "dep": "2027-05-17 23:00",
-       "arr": "2027-05-18 12:50",
-       "duration": 470,
-       "airplane": "Boeing 787",
-       "overnight": true
-      },
-      {
-       "airline": "British Airways",
-       "code": "BA",
-       "flight_number": "BA 586",
-       "from": "LHR",
-       "to": "MXP",
-       "dep": "2027-05-18 14:35",
-       "arr": "2027-05-18 17:45",
-       "duration": 130,
-       "airplane": "Airbus A320",
-       "overnight": false
-      }
-     ],
-     "carriers": [
-      "AA",
-      "BA"
-     ],
-     "primary": "AA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
-    }
-   ],
-   "min": 1460,
-   "by_airline": {
-    "UA": 1460,
-    "AA": 1472,
-    "DL": 1472
-   },
-   "insights": {
-    "lowest_price": null,
-    "price_level": null,
-    "typical_price_range": null
-   },
-   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoqEgoyMDI3LTA1LTE3MgJBQTICVUEyAkRMagcIARIDT1JEcgcIARIDTVhQGioSCjIwMjctMDUtMjQyAkFBMgJVQTICRExqBwgBEgNNWFByBwgBEgNPUkRAAUgBcAGYAQE&tfu=EgIIAQ"
   },
   "rt_gva_any": {
    "options": [
@@ -1905,8 +1339,7 @@
       "LX"
      ],
      "primary": "LX",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+     "via_partner": false
     },
     {
      "price": 791,
@@ -2022,8 +1455,7 @@
       "LX"
      ],
      "primary": "LX",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+     "via_partner": false
     },
     {
      "price": 791,
@@ -2121,8 +1553,7 @@
       "LX"
      ],
      "primary": "LX",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+     "via_partner": false
     },
     {
      "price": 904,
@@ -2167,8 +1598,7 @@
       "UA"
      ],
      "primary": "UA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+     "via_partner": false
     },
     {
      "price": 911,
@@ -2212,8 +1642,7 @@
       "LX"
      ],
      "primary": "LX",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+     "via_partner": false
     },
     {
      "price": 911,
@@ -2258,8 +1687,7 @@
       "UA"
      ],
      "primary": "UA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+     "via_partner": false
     },
     {
      "price": 914,
@@ -2303,8 +1731,7 @@
       "LH"
      ],
      "primary": "LH",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+     "via_partner": false
     },
     {
      "price": 925,
@@ -2348,8 +1775,7 @@
       "LH"
      ],
      "primary": "LH",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png"
+     "via_partner": false
     },
     {
      "price": 933,
@@ -2393,8 +1819,7 @@
       "LX"
      ],
      "primary": "LX",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+     "via_partner": false
     },
     {
      "price": 933,
@@ -2438,8 +1863,7 @@
       "OS"
      ],
      "primary": "OS",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/OS.png"
+     "via_partner": false
     },
     {
      "price": 933,
@@ -2483,8 +1907,7 @@
       "LX"
      ],
      "primary": "LX",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+     "via_partner": false
     },
     {
      "price": 954,
@@ -2528,8 +1951,7 @@
       "AF"
      ],
      "primary": "AF",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png"
+     "via_partner": false
     },
     {
      "price": 955,
@@ -2574,8 +1996,7 @@
       "BA"
      ],
      "primary": "AA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png"
+     "via_partner": false
     },
     {
      "price": 958,
@@ -2619,8 +2040,7 @@
       "KL"
      ],
      "primary": "KL",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png"
+     "via_partner": false
     },
     {
      "price": 969,
@@ -2664,8 +2084,7 @@
       "BA"
      ],
      "primary": "BA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+     "via_partner": false
     },
     {
      "price": 985,
@@ -2709,8 +2128,7 @@
       "BA"
      ],
      "primary": "BA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+     "via_partner": false
     },
     {
      "price": 997,
@@ -2754,8 +2172,7 @@
       "BA"
      ],
      "primary": "BA",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png"
+     "via_partner": false
     },
     {
      "price": 1161,
@@ -2799,8 +2216,7 @@
       "EI"
      ],
      "primary": "EI",
-     "via_partner": false,
-     "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EI.png"
+     "via_partner": false
     }
    ],
    "min": 791,
