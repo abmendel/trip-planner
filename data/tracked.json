@@ -1,0 +1,23 @@
+[
+ {
+  "id": "ORD-PHL-EWR-GVA-GVA-2027-05-17-2027-05-24-any",
+  "name": "Geneva \u00b7 May 2027",
+  "query": {
+   "origins": [
+    "ORD",
+    "PHL",
+    "EWR"
+   ],
+   "to": "GVA",
+   "return_from": "GVA",
+   "depart": "2027-05-17",
+   "return": "2027-05-24",
+   "airlines": "any",
+   "hubs": [],
+   "travelers": 2,
+   "req": "",
+   "name": "Geneva \u00b7 May 2027"
+  },
+  "added": "2026-12-14T00:00:00+00:00"
+ }
+]

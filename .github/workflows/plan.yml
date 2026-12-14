@@ -1,0 +1,31 @@
+name: Plan trip
+
+on:
+  workflow_dispatch:          # started from the website's planner
+    inputs:
+      request:
+        description: "Request JSON (action: search | track | untrack)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Run request
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          REQUEST: ${{ inputs.request }}
+        run: python3 scripts/plan_search.py
+      - name: Save results
+        run: |
+          git config user.name "flight-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Trip planner request [skip ci]"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep 4; done

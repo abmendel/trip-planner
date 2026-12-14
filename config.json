@@ -1,0 +1,9 @@
+{
+  "currency": "USD",
+  "home_airports": {"ORD": "Chicago O'Hare", "PHL": "Philadelphia", "EWR": "Newark"},
+  "tracked_airlines": ["AA", "UA", "DL"],
+  "hubs": {"LHR": "London", "DUB": "Dublin", "CDG": "Paris", "AMS": "Amsterdam", "LIS": "Lisbon",
+           "FRA": "Frankfurt", "ZRH": "Zurich", "KEF": "Reykjavik", "MAD": "Madrid", "BCN": "Barcelona"},
+  "min_self_transfer_minutes": 180,
+  "max_searches_per_plan": 40
+}
