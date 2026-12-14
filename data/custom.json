@@ -1,5 +1,354 @@
 [
  {
+  "id": "rebm2cjj",
+  "searched_at": "2026-12-14T00:56:47+00:00",
+  "query": {
+   "from": "ORD",
+   "to": "LHR",
+   "depart": "2027-05-17",
+   "return": "2027-05-24",
+   "airlines": "any",
+   "hubs": false,
+   "req": "rebm2cjj",
+   "return_from": "LHR"
+  },
+  "direct": {
+   "options": [
+    {
+     "price": 858,
+     "total_duration": 955,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "KEF",
+       "name": "Keflav\u00edk International Airport",
+       "duration": 400,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Icelandair",
+       "code": "FI",
+       "flight_number": "FI 856",
+       "from": "ORD",
+       "to": "KEF",
+       "dep": "2027-05-17 22:25",
+       "arr": "2027-05-18 09:30",
+       "duration": 365,
+       "airplane": "Boeing 737MAX 8 Passenger",
+       "overnight": true
+      },
+      {
+       "airline": "Icelandair",
+       "code": "FI",
+       "flight_number": "FI 454",
+       "from": "KEF",
+       "to": "LHR",
+       "dep": "2027-05-18 16:10",
+       "arr": "2027-05-18 20:20",
+       "duration": 190,
+       "airplane": "Airbus A321neo",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "FI"
+     ],
+     "primary": "FI",
+     "via_partner": false
+    },
+    {
+     "price": 961,
+     "total_duration": 500,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 938",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 21:35",
+       "arr": "2027-05-18 11:55",
+       "duration": 500,
+       "airplane": "Boeing 767",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "UA"
+     ],
+     "primary": "UA",
+     "via_partner": false
+    },
+    {
+     "price": 961,
+     "total_duration": 495,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 929",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 16:05",
+       "arr": "2027-05-18 06:20",
+       "duration": 495,
+       "airplane": "Boeing 767",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "UA"
+     ],
+     "primary": "UA",
+     "via_partner": false
+    },
+    {
+     "price": 961,
+     "total_duration": 500,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 920",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 18:10",
+       "arr": "2027-05-18 08:30",
+       "duration": 500,
+       "airplane": "Boeing 767",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "UA"
+     ],
+     "primary": "UA",
+     "via_partner": false
+    },
+    {
+     "price": 964,
+     "total_duration": 765,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "YUL",
+       "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+       "duration": 225,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Air Canada",
+       "code": "AC",
+       "flight_number": "AC 8482",
+       "from": "ORD",
+       "to": "YUL",
+       "dep": "2027-05-17 15:15",
+       "arr": "2027-05-17 18:30",
+       "duration": 135,
+       "airplane": "Embraer 175",
+       "overnight": false
+      },
+      {
+       "airline": "Air Canada",
+       "code": "AC",
+       "flight_number": "AC 866",
+       "from": "YUL",
+       "to": "LHR",
+       "dep": "2027-05-17 22:15",
+       "arr": "2027-05-18 10:00",
+       "duration": 405,
+       "airplane": "Airbus A330",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "AC"
+     ],
+     "primary": "AC",
+     "via_partner": false
+    },
+    {
+     "price": 1017,
+     "total_duration": 470,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 294",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 17:00",
+       "arr": "2027-05-18 06:50",
+       "duration": 470,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "BA"
+     ],
+     "primary": "BA",
+     "via_partner": false
+    },
+    {
+     "price": 1017,
+     "total_duration": 470,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 98",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 23:00",
+       "arr": "2027-05-18 12:50",
+       "duration": 470,
+       "airplane": "Boeing 787",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "AA"
+     ],
+     "primary": "AA",
+     "via_partner": false
+    },
+    {
+     "price": 1017,
+     "total_duration": 485,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 86",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 18:00",
+       "arr": "2027-05-18 08:05",
+       "duration": 485,
+       "airplane": "Boeing 787",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "AA"
+     ],
+     "primary": "AA",
+     "via_partner": false
+    },
+    {
+     "price": 1017,
+     "total_duration": 490,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 298",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 19:25",
+       "arr": "2027-05-18 09:35",
+       "duration": 490,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "BA"
+     ],
+     "primary": "BA",
+     "via_partner": false
+    },
+    {
+     "price": 1017,
+     "total_duration": 470,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 46",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 20:40",
+       "arr": "2027-05-18 10:30",
+       "duration": 470,
+       "airplane": "Boeing 787",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "AA"
+     ],
+     "primary": "AA",
+     "via_partner": false
+    },
+    {
+     "price": 1017,
+     "total_duration": 480,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "British Airways",
+       "code": "BA",
+       "flight_number": "BA 296",
+       "from": "ORD",
+       "to": "LHR",
+       "dep": "2027-05-17 22:00",
+       "arr": "2027-05-18 12:00",
+       "duration": 480,
+       "airplane": "Boeing 777",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "BA"
+     ],
+     "primary": "BA",
+     "via_partner": false
+    }
+   ],
+   "min": 858,
+   "by_airline": {
+    "FI": 858,
+    "UA": 961,
+    "AC": 964,
+    "BA": 1017,
+    "AA": 1017
+   },
+   "insights": {
+    "lowest_price": 858,
+    "price_level": "typical",
+    "typical_price_range": [
+     800,
+     1250
+    ]
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTE3agcIARIDT1JEcgcIARIDTEhSGh4SCjIwMjctMDUtMjRqBwgBEgNMSFJyBwgBEgNPUkRAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  "searches_used": 1
+ },
+ {
   "id": "qv2hlj64",
   "searched_at": "2026-12-14T00:53:12+00:00",
   "query": {
