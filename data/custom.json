@@ -1,0 +1,392 @@
+[
+ {
+  "id": "1",
+  "searched_at": "2026-12-14T00:49:38+00:00",
+  "query": {
+   "from": "ORD",
+   "to": "MXP",
+   "depart": "2027-05-17",
+   "return": "2027-05-24",
+   "airlines": "any",
+   "hubs": false,
+   "return_from": "MXP",
+   "req": ""
+  },
+  "direct": {
+   "options": [
+    {
+     "price": 710,
+     "total_duration": 760,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "FRA",
+       "name": "Frankfurt Airport",
+       "duration": 170,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Condor",
+       "code": "DE",
+       "flight_number": "DE 2075",
+       "from": "ORD",
+       "to": "FRA",
+       "dep": "2027-05-17 20:20",
+       "arr": "2027-05-18 11:50",
+       "duration": 510,
+       "airplane": "Airbus A330-900neo",
+       "overnight": true
+      },
+      {
+       "airline": "Condor",
+       "code": "DE",
+       "flight_number": "DE 4264",
+       "from": "FRA",
+       "to": "MXP",
+       "dep": "2027-05-18 14:40",
+       "arr": "2027-05-18 16:00",
+       "duration": 80,
+       "airplane": "Embraer 190",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "DE"
+     ],
+     "primary": "DE",
+     "via_partner": false
+    },
+    {
+     "price": 1060,
+     "total_duration": 1040,
+     "stops": 2,
+     "layovers": [
+      {
+       "id": "JFK",
+       "name": "John F. Kennedy International Airport",
+       "duration": 121,
+       "overnight": false
+      },
+      {
+       "id": "FRA",
+       "name": "Frankfurt Airport",
+       "duration": 220,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "American",
+       "code": "AA",
+       "flight_number": "AA 4469",
+       "from": "ORD",
+       "to": "JFK",
+       "dep": "2027-05-17 10:40",
+       "arr": "2027-05-17 14:19",
+       "duration": 159,
+       "airplane": "Embraer 175",
+       "overnight": false
+      },
+      {
+       "airline": "Condor",
+       "code": "DE",
+       "flight_number": "DE 2017",
+       "from": "JFK",
+       "to": "FRA",
+       "dep": "2027-05-17 16:20",
+       "arr": "2027-05-18 06:00",
+       "duration": 460,
+       "airplane": "Airbus A330-900neo",
+       "overnight": true
+      },
+      {
+       "airline": "Condor",
+       "code": "DE",
+       "flight_number": "DE 4262",
+       "from": "FRA",
+       "to": "MXP",
+       "dep": "2027-05-18 09:40",
+       "arr": "2027-05-18 11:00",
+       "duration": 80,
+       "airplane": "Embraer 190",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "AA",
+      "DE"
+     ],
+     "primary": "AA",
+     "via_partner": false
+    },
+    {
+     "price": 1074,
+     "total_duration": 870,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "IST",
+       "name": "Istanbul Airport",
+       "duration": 80,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Turkish Airlines",
+       "code": "TK",
+       "flight_number": "TK 186",
+       "from": "ORD",
+       "to": "IST",
+       "dep": "2027-05-17 11:20",
+       "arr": "2027-05-18 05:45",
+       "duration": 625,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "Turkish Airlines",
+       "code": "TK",
+       "flight_number": "TK 1873",
+       "from": "IST",
+       "to": "MXP",
+       "dep": "2027-05-18 07:05",
+       "arr": "2027-05-18 08:50",
+       "duration": 165,
+       "airplane": "Airbus A350",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "TK"
+     ],
+     "primary": "TK",
+     "via_partner": false
+    },
+    {
+     "price": 1074,
+     "total_duration": 880,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "IST",
+       "name": "Istanbul Airport",
+       "duration": 60,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Turkish Airlines",
+       "code": "TK",
+       "flight_number": "TK 6",
+       "from": "ORD",
+       "to": "IST",
+       "dep": "2027-05-17 20:05",
+       "arr": "2027-05-18 14:50",
+       "duration": 645,
+       "airplane": "Boeing 777",
+       "overnight": true
+      },
+      {
+       "airline": "Turkish Airlines",
+       "code": "TK",
+       "flight_number": "TK 1875",
+       "from": "IST",
+       "to": "MXP",
+       "dep": "2027-05-18 15:50",
+       "arr": "2027-05-18 17:45",
+       "duration": 175,
+       "airplane": "Boeing 777",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "TK"
+     ],
+     "primary": "TK",
+     "via_partner": false
+    },
+    {
+     "price": 1098,
+     "total_duration": 845,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "WAW",
+       "name": "Warsaw Chopin Airport",
+       "duration": 165,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "LOT",
+       "code": "LO",
+       "flight_number": "LO 4",
+       "from": "ORD",
+       "to": "WAW",
+       "dep": "2027-05-17 21:50",
+       "arr": "2027-05-18 13:55",
+       "duration": 545,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "LOT",
+       "code": "LO",
+       "flight_number": "LO 319",
+       "from": "WAW",
+       "to": "MXP",
+       "dep": "2027-05-18 16:40",
+       "arr": "2027-05-18 18:55",
+       "duration": 135,
+       "airplane": "Embraer 195 E2",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "LO"
+     ],
+     "primary": "LO",
+     "via_partner": false
+    },
+    {
+     "price": 1415,
+     "total_duration": 535,
+     "stops": 0,
+     "layovers": [],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 416",
+       "from": "ORD",
+       "to": "MXP",
+       "dep": "2027-05-17 21:25",
+       "arr": "2027-05-18 13:20",
+       "duration": 535,
+       "airplane": "Boeing 787-10",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "UA"
+     ],
+     "primary": "UA",
+     "via_partner": false
+    },
+    {
+     "price": 1418,
+     "total_duration": 715,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "YUL",
+       "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+       "duration": 120,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "Air Canada",
+       "code": "AC",
+       "flight_number": "AC 8482",
+       "from": "ORD",
+       "to": "YUL",
+       "dep": "2027-05-17 15:15",
+       "arr": "2027-05-17 18:30",
+       "duration": 135,
+       "airplane": "Embraer 175",
+       "overnight": false
+      },
+      {
+       "airline": "Air Canada",
+       "code": "AC",
+       "flight_number": "AC 894",
+       "from": "YUL",
+       "to": "MXP",
+       "dep": "2027-05-17 20:30",
+       "arr": "2027-05-18 10:10",
+       "duration": 460,
+       "airplane": "Airbus A330",
+       "overnight": true
+      }
+     ],
+     "carriers": [
+      "AC"
+     ],
+     "primary": "AC",
+     "via_partner": false
+    },
+    {
+     "price": 1442,
+     "total_duration": 690,
+     "stops": 1,
+     "layovers": [
+      {
+       "id": "MUC",
+       "name": "Munich International Airport",
+       "duration": 95,
+       "overnight": false
+      }
+     ],
+     "segments": [
+      {
+       "airline": "United",
+       "code": "UA",
+       "flight_number": "UA 953",
+       "from": "ORD",
+       "to": "MUC",
+       "dep": "2027-05-17 17:55",
+       "arr": "2027-05-18 09:40",
+       "duration": 525,
+       "airplane": "Boeing 787",
+       "overnight": true
+      },
+      {
+       "airline": "Air Dolomiti",
+       "code": "EN",
+       "flight_number": "EN 1860",
+       "from": "MUC",
+       "to": "MXP",
+       "dep": "2027-05-18 11:15",
+       "arr": "2027-05-18 12:25",
+       "duration": 70,
+       "airplane": "Embraer 195",
+       "overnight": false
+      }
+     ],
+     "carriers": [
+      "EN",
+      "UA"
+     ],
+     "primary": "UA",
+     "via_partner": false
+    }
+   ],
+   "min": 710,
+   "by_airline": {
+    "DE": 710,
+    "AA": 1060,
+    "TK": 1074,
+    "LO": 1098,
+    "UA": 1415,
+    "AC": 1418
+   },
+   "insights": {
+    "lowest_price": 710,
+    "price_level": "low",
+    "typical_price_range": [
+     810,
+     1300
+    ]
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTE3agcIARIDT1JEcgcIARIDTVhQGh4SCjIwMjctMDUtMjRqBwgBEgNNWFByBwgBEgNPUkRAAUgBcAGYAQE&tfu=EgIIAQ"
+  },
+  "searches_used": 1
+ }
+]
