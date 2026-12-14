@@ -1,6 +1,8 @@
 """Shared helpers: SerpApi Google Flights searches and the European hub split-ticket finder."""
 import json
 import os
+import threading
+from concurrent.futures import ThreadPoolExecutor
 import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta
@@ -13,6 +15,7 @@ DATA.mkdir(exist_ok=True)
 API = "https://serpapi.com/search.json"
 TRACKED = set(CONFIG["airlines"])
 SEARCHES_USED = 0
+_LOCK = threading.Lock()
 
 # Partner carriers whose flights AA/UA/DL sell as codeshares (alliance / joint-venture partners).
 PARTNERS = {
@@ -33,7 +36,8 @@ def api_key():
 
 def call(params):
     global SEARCHES_USED
-    SEARCHES_USED += 1
+    with _LOCK:
+        SEARCHES_USED += 1
     url = API + "?" + urllib.parse.urlencode(params)
     with urllib.request.urlopen(url, timeout=90) as r:
         return json.loads(r.read().decode())
@@ -132,18 +136,19 @@ def hub_scan(origin, dest, out_date, ret_date, hubs, return_from=None):
     flights hub->dest (day after departure) and return_from->hub (the day before
     the flight home, so you get a free night in the hub city). 3 searches per hub."""
     return_from = return_from or dest
-    results = []
-    for hub in hubs:
-        if hub in (dest, return_from, origin):
-            continue
+    hubs = [h for h in hubs if h not in (dest, return_from, origin)]
+
+    def one_hub(hub):
         row = {"hub": hub}
         try:
-            rt = run_search({"type": 1, "departure_id": origin, "arrival_id": hub,
-                             "outbound_date": out_date, "return_date": ret_date}, limit=12)
-            to_dest = run_search({"type": 2, "departure_id": hub, "arrival_id": dest,
-                                  "outbound_date": _shift(out_date, 1)}, limit=15)
-            back = run_search({"type": 2, "departure_id": return_from, "arrival_id": hub,
-                               "outbound_date": _shift(ret_date, -1)}, limit=5)
+            with ThreadPoolExecutor(3) as ex:  # the 3 searches for a hub run at the same time
+                f_rt = ex.submit(run_search, {"type": 1, "departure_id": origin, "arrival_id": hub,
+                                             "outbound_date": out_date, "return_date": ret_date}, 12)
+                f_to = ex.submit(run_search, {"type": 2, "departure_id": hub, "arrival_id": dest,
+                                             "outbound_date": _shift(out_date, 1)}, 15)
+                f_back = ex.submit(run_search, {"type": 2, "departure_id": return_from, "arrival_id": hub,
+                                               "outbound_date": _shift(ret_date, -1)}, 5)
+                rt, to_dest, back = f_rt.result(), f_to.result(), f_back.result()
             best = None
             for a in rt["options"]:
                 arr = _t(a["segments"][-1]["arr"])
@@ -162,7 +167,10 @@ def hub_scan(origin, dest, out_date, ret_date, hubs, return_from=None):
                 row["note"] = "No workable combination (no onward flight with a 3h+ gap, or no return flight)."
         except Exception as e:
             row["error"] = str(e)
-        results.append(row)
         print(f"hub {hub}: {row.get('total', row.get('note') or row.get('error'))}")
+        return row
+
+    with ThreadPoolExecutor(len(hubs) or 1) as ex:  # all hubs at once
+        results = list(ex.map(one_hub, hubs))
     results.sort(key=lambda r: r.get("total") or 1e9)
     return results

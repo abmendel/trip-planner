@@ -20,16 +20,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          fetch-depth: 1
       - name: Run search
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           ISSUE_BODY: ${{ github.event.issue.body }}
           QUERY: ${{ inputs.query }}
-        run: python scripts/custom_search.py
+        run: python3 scripts/custom_search.py
       - name: Save results
         run: |
           git config user.name "flight-bot"

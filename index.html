@@ -402,6 +402,20 @@ function renderSearch(){
   };
   renderTokenStatus();
 }
+// Read a file straight from the repo through GitHub's API, so results show up the moment
+// they're saved instead of after the website rebuilds (~1 min).
+async function repoJSON(path, token){
+  const url = `https://api.github.com/repos/abmendel/trip-planner/contents/${path}?ref=main&t=${Date.now()}`;
+  for (const auth of [true, false]) {   // with the token first; the repo is public, so plain reads also work
+    try {
+      const h = {Accept: 'application/vnd.github.raw+json'};
+      if (auth) h.Authorization = `Bearer ${token}`;
+      const r = await fetch(url, {headers: h, cache: 'no-store'});
+      if (r.ok) return r.json();
+    } catch {}
+  }
+  return getJSON(path);   // last resort: the website copy
+}
 const TOKEN_KEY = 'tripPlannerGithubToken';
 const tokenGet = () => { try { return localStorage.getItem(TOKEN_KEY) } catch { return null } };
 const tokenSet = v => { try { v ? localStorage.setItem(TOKEN_KEY, v) : localStorage.removeItem(TOKEN_KEY) } catch {} };
@@ -430,7 +444,7 @@ function showTokenSetup(q, route){
   };
 }
 async function startSearch(q, route, token){
-  $('#pending').innerHTML = `<div class="pending">⏳ Searching <b>${route}</b>… results usually appear here in 2–3 minutes. You can leave this page open.</div>`;
+  $('#pending').innerHTML = `<div class="pending">⏳ Searching <b>${route}</b>… results usually appear here in under a minute (a bit longer with layover cities).</div>`;
   let r;
   try {
     r = await fetch('https://api.github.com/repos/abmendel/trip-planner/actions/workflows/search.yml/dispatches', {
@@ -447,11 +461,11 @@ async function startSearch(q, route, token){
   }
   const started = Date.now();
   const poll = setInterval(async () => {
-    const c = (await getJSON('data/custom.json')) || [];
+    const c = (await repoJSON('data/custom.json', token)) || [];
     const hit = c.find(x => String(x.id) === q.req);
-    if (hit){ clearInterval(poll); CUSTOM = c; ACCT = await getJSON('data/account.json'); $('#pending').innerHTML=''; renderCustom(hit.id); renderMeta(); }
+    if (hit){ clearInterval(poll); CUSTOM = c; ACCT = (await repoJSON('data/account.json', token)) || ACCT; $('#pending').innerHTML=''; renderCustom(hit.id); renderMeta(); }
     else if (Date.now()-started > 12*60000){ clearInterval(poll); $('#pending').innerHTML = '<div class="pending">This is taking longer than usual. Refresh the page in a few minutes, or check the Actions tab on GitHub.</div>'; }
-  }, 15000);
+  }, 4000);
 }
 function renderCustom(openId){
   if (!CUSTOM.length){ $('#custom').innerHTML=''; return; }
