@@ -17,6 +17,13 @@ DATA = ROOT / "data"
 DATA.mkdir(exist_ok=True)
 API = "https://serpapi.com/search.json"
 TRACKED = set(CONFIG["airlines"])
+# Partner carriers whose flights AA/UA/DL sell as codeshares (alliance / joint-venture partners).
+PARTNERS = {
+    "UA": {"LX", "LH", "OS", "SN", "AC", "TP", "LO", "A3", "NH", "EW", "EN"},
+    "DL": {"AF", "KL", "VS", "SK", "KE", "AM", "WS"},
+    "AA": {"BA", "IB", "AY", "QR", "JL", "AS", "EI"},
+}
+PARTNER_OF = {c: a for a, cs in PARTNERS.items() for c in cs}
 
 
 def build_params(s, key):
@@ -55,7 +62,7 @@ def carrier_code(seg):
     return fn[:2].upper() if len(fn) >= 2 else ""
 
 
-def simplify(it):
+def simplify(it, map_partners=True):
     segs = []
     for f in it.get("flights", []):
         segs.append({
@@ -72,6 +79,7 @@ def simplify(it):
         })
     codes = [s["code"] for s in segs if s["code"]]
     tracked = [c for c in codes if c in TRACKED]
+    partner = [PARTNER_OF[c] for c in codes if PARTNER_OF.get(c) in TRACKED] if map_partners else []
     return {
         "price": it.get("price"),
         "total_duration": it.get("total_duration"),
@@ -83,7 +91,8 @@ def simplify(it):
         ],
         "segments": segs,
         "carriers": sorted(set(codes)),
-        "primary": tracked[0] if tracked else (codes[0] if codes else ""),
+        "primary": tracked[0] if tracked else (partner[0] if partner else (codes[0] if codes else "")),
+        "via_partner": not tracked and bool(partner),
         "airline_logo": it.get("airline_logo"),
     }
 
@@ -92,7 +101,7 @@ def run_search(s, key):
     raw = call(build_params(s, key))
     if raw.get("error"):
         raise RuntimeError(raw["error"])
-    its = [simplify(i) for i in raw.get("best_flights", []) + raw.get("other_flights", [])]
+    its = [simplify(i, s.get("filter_airlines", False)) for i in raw.get("best_flights", []) + raw.get("other_flights", [])]
     its = [i for i in its if isinstance(i["price"], (int, float))]
     its.sort(key=lambda i: i["price"])
     pi = raw.get("price_insights") or {}

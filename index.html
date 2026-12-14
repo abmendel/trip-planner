@@ -251,7 +251,7 @@ function renderFlights(){
         ${o.segments.map(g=>`<div class="seg"><span class="tag" style="background:${COLORS[g.code]||'#8a8f98'}">${g.flight_number||''}</span><b>${g.from} ${t(g.dep)}</b> → <b>${g.to} ${t(g.arr)}</b> <span class="lay">${d(g.dep)} · ${g.airline}${g.airplane?' · '+g.airplane:''}</span></div>`).join('')}
         ${o.layovers.length?`<div class="lay">Layover: ${o.layovers.map(l=>`${l.id} ${dur(l.duration)}${l.overnight?' (overnight)':''}`).join(', ')}</div>`:''}
       </div>
-      <div style="text-align:right"><b>${dur(o.total_duration)}</b><div class="lay">${o.stops===0?'Nonstop':o.stops+' stop'+(o.stops>1?'s':'')}</div></div>
+      <div style="text-align:right">${o.via_partner?`<div class="lay">Sold via ${NAMES[o.primary]} partner</div>`:''}<b>${dur(o.total_duration)}</b><div class="lay">${o.stops===0?'Nonstop':o.stops+' stop'+(o.stops>1?'s':'')}</div></div>
     </div>`).join('');
 }
 
