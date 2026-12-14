@@ -1,21 +1,22 @@
 name: Custom flight search
 
 on:
-  issues:
+  workflow_dispatch:        # started directly from the website
+    inputs:
+      query:
+        description: "Search details (JSON)"
+        required: true
+  issues:                   # fallback: started from a GitHub issue
     types: [opened]
 
 permissions:
   contents: write
   issues: write
 
-concurrency:
-  group: data-writes
-  cancel-in-progress: false
-
 jobs:
   search:
     # Only the repo owner and collaborators can run searches (protects the SerpApi quota)
-    if: startsWith(github.event.issue.title, 'Flight search') && contains(fromJSON('["OWNER","COLLABORATOR","MEMBER"]'), github.event.issue.author_association)
+    if: github.event_name == 'workflow_dispatch' || (startsWith(github.event.issue.title, 'Flight search') && contains(fromJSON('["OWNER","COLLABORATOR","MEMBER"]'), github.event.issue.author_association))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -27,15 +28,17 @@ jobs:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           ISSUE_BODY: ${{ github.event.issue.body }}
+          QUERY: ${{ inputs.query }}
         run: python scripts/custom_search.py
       - name: Save results
         run: |
           git config user.name "flight-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/
-          git diff --cached --quiet || git commit -m "Custom search #${{ github.event.issue.number }}"
+          git diff --cached --quiet || git commit -m "Custom flight search"
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
       - name: Reply and close issue
+        if: github.event_name == 'issues'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

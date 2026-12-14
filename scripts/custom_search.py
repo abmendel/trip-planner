@@ -27,6 +27,7 @@ def parse(body):
         raise ValueError("Dates must look like 2027-05-17.")
     q["airlines"] = "tracked" if q.get("airlines") == "tracked" else "any"
     q["hubs"] = bool(q.get("hubs")) and bool(q.get("return"))
+    q["req"] = re.sub(r"[^A-Za-z0-9-]", "", str(q.get("req", "")))[:40]
     return q
 
 
@@ -51,11 +52,14 @@ def run(q):
 
 def main():
     F.api_key()
-    num = int(os.environ["ISSUE_NUMBER"])
+    # Started either from the website (QUERY = JSON) or from a GitHub issue (ISSUE_BODY)
+    raw = os.environ.get("QUERY") or os.environ.get("ISSUE_BODY", "")
+    num = os.environ.get("ISSUE_NUMBER") or os.environ.get("GITHUB_RUN_ID") or "0"
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    entry = {"id": num, "searched_at": now}
+    entry = {"id": str(num), "searched_at": now}
     try:
-        q = parse(os.environ.get("ISSUE_BODY", ""))
+        q = parse(raw)
+        entry["id"] = str(q.get("req") or num)
         entry["query"] = q
         entry.update(run(q))
     except Exception as e:
@@ -64,7 +68,7 @@ def main():
 
     path = F.DATA / "custom.json"
     log = json.loads(path.read_text()) if path.exists() else []
-    log = [e for e in log if e["id"] != num]
+    log = [e for e in log if str(e["id"]) != entry["id"]]
     log.insert(0, entry)
     path.write_text(json.dumps(log[:15], indent=1))  # keep the 15 most recent searches
 

@@ -151,7 +151,7 @@ footer{color:var(--muted);font-size:12px;margin-top:40px;text-align:center}
       <button class="go" type="submit">Search</button>
     </form>
     <datalist id="airports"></datalist>
-    <div class="pp" style="margin-top:10px">Clicking Search opens a pre-filled request on GitHub. Click <b>Create</b> there, and results show up here in about 2–3 minutes. A basic search uses 1 of your monthly searches; adding layover cities uses about 16.</div>
+    <div class="pp" style="margin-top:10px"><span id="tokenStatus"></span> A basic search uses 1 of your monthly searches; adding layover cities uses about 16.</div>
     <div id="pending"></div>
     <div id="custom"></div>
   </div>
@@ -393,19 +393,64 @@ function renderSearch(){
       depart: f.get('depart'), return: f.get('return') || undefined,
       airlines: f.get('airlines'), hubs: !!f.get('hubs')
     };
+    q.req = Math.random().toString(36).slice(2, 10);
     const route = `${q.from} → ${q.to}${q.return?` → ${q.return_from||q.to} → ${q.from}`:''}`;
-    const body = `Search request from the trip website. Click **Create** below; results appear on the site in about 2–3 minutes.\n\n\`\`\`json\n${JSON.stringify(q,null,1)}\n\`\`\``;
-    const url = `https://github.com/abmendel/trip-planner/issues/new?title=${encodeURIComponent('Flight search: '+route)}&body=${encodeURIComponent(body)}`;
-    window.open(url, '_blank');
-    const started = Date.now();
-    $('#pending').innerHTML = `<div class="pending">⏳ Waiting for <b>${route}</b>. After you click <b>Create</b> on GitHub, this page checks for results automatically.</div>`;
-    const poll = setInterval(async () => {
-      const c = (await getJSON('data/custom.json')) || [];
-      const hit = c.find(x => new Date(x.searched_at) > started - 60000 && x.query?.from===q.from && x.query?.to===q.to);
-      if (hit){ clearInterval(poll); CUSTOM = c; ACCT = await getJSON('data/account.json'); $('#pending').innerHTML=''; renderCustom(hit.id); renderMeta(); }
-      else if (Date.now()-started > 12*60000){ clearInterval(poll); $('#pending').innerHTML = '<div class="pending">Still no results. Check that the GitHub request was created, then refresh this page in a few minutes.</div>'; }
-    }, 20000);
+    const token = tokenGet();
+    if (!token){ showTokenSetup(q, route); return; }
+    startSearch(q, route, token);
   };
+  renderTokenStatus();
+}
+const TOKEN_KEY = 'tripPlannerGithubToken';
+const tokenGet = () => { try { return localStorage.getItem(TOKEN_KEY) } catch { return null } };
+const tokenSet = v => { try { v ? localStorage.setItem(TOKEN_KEY, v) : localStorage.removeItem(TOKEN_KEY) } catch {} };
+function renderTokenStatus(){
+  $('#tokenStatus').innerHTML = tokenGet()
+    ? `✅ Searching is set up on this device. <a href="#" id="forgetTok">Remove token</a>`
+    : `Searching runs on this page after a one-time setup on each device.`;
+  const f = $('#forgetTok'); if (f) f.onclick = e => { e.preventDefault(); tokenSet(null); renderTokenStatus(); };
+}
+function showTokenSetup(q, route){
+  $('#pending').innerHTML = `<div class="pending"><b>One-time setup for this device</b> (about 2 minutes)
+    <ol style="margin:8px 0 8px 18px;padding:0">
+      <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank">GitHub → new fine-grained token</a>.</li>
+      <li>Name it <i>trip-planner search</i>, and set an expiration after your trip (e.g. June 2027).</li>
+      <li>Under <b>Repository access</b>, choose <b>Only select repositories</b> → <b>trip-planner</b>.</li>
+      <li>Under <b>Permissions → Repository permissions</b>, set <b>Actions</b> to <b>Read and write</b>. Leave everything else as is.</li>
+      <li>Click <b>Generate token</b>, copy it, and paste it here:</li>
+    </ol>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><input id="tokIn" type="password" placeholder="github_pat_…" style="flex:1;min-width:220px;border:1px solid var(--line);border-radius:9px;padding:8px 10px;font:inherit">
+    <button class="go" id="tokSave" type="button">Save &amp; search</button></div>
+    <div class="pp" style="margin-top:6px">The token stays only in this browser. It can start the search job and nothing else, and it can't read your SerpApi key.</div></div>`;
+  $('#tokSave').onclick = () => {
+    const v = $('#tokIn').value.trim();
+    if (!v) return;
+    tokenSet(v); renderTokenStatus(); startSearch(q, route, v);
+  };
+}
+async function startSearch(q, route, token){
+  $('#pending').innerHTML = `<div class="pending">⏳ Searching <b>${route}</b>… results usually appear here in 2–3 minutes. You can leave this page open.</div>`;
+  let r;
+  try {
+    r = await fetch('https://api.github.com/repos/abmendel/trip-planner/actions/workflows/search.yml/dispatches', {
+      method: 'POST',
+      headers: {Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28'},
+      body: JSON.stringify({ref: 'main', inputs: {query: JSON.stringify(q)}})
+    });
+  } catch (e) { r = {status: 0}; }
+  if (r.status !== 204){
+    const bad = r.status === 401 || r.status === 403 || r.status === 404;
+    if (bad) { tokenSet(null); renderTokenStatus(); }
+    $('#pending').innerHTML = `<div class="pending">⚠️ The search couldn't start (${r.status || 'network error'}). ${bad ? 'The token was rejected or is missing the Actions permission. Search again to set up a new one.' : 'Try again in a minute.'}</div>`;
+    return;
+  }
+  const started = Date.now();
+  const poll = setInterval(async () => {
+    const c = (await getJSON('data/custom.json')) || [];
+    const hit = c.find(x => String(x.id) === q.req);
+    if (hit){ clearInterval(poll); CUSTOM = c; ACCT = await getJSON('data/account.json'); $('#pending').innerHTML=''; renderCustom(hit.id); renderMeta(); }
+    else if (Date.now()-started > 12*60000){ clearInterval(poll); $('#pending').innerHTML = '<div class="pending">This is taking longer than usual. Refresh the page in a few minutes, or check the Actions tab on GitHub.</div>'; }
+  }, 15000);
 }
 function renderCustom(openId){
   if (!CUSTOM.length){ $('#custom').innerHTML=''; return; }
@@ -415,7 +460,7 @@ function renderCustom(openId){
     const dates = q.depart ? `${q.depart}${q.return?' to '+q.return:''} · ${q.airlines==='tracked'?'AA/UA/DL':'any airline'}` : '';
     if (c.error) return `<details class="res"><summary><b>${route}</b><span class="err">${c.error}</span></summary></details>`;
     const dm = c.direct?.min, hb = (c.hubs||[]).find(h=>h.total);
-    return `<details class="res" ${c.id===openId||(openId==null&&i===0)?'open':''}><summary>
+    return `<details class="res" ${String(c.id)===String(openId)||(openId==null&&i===0)?'open':''}><summary>
         <span><b>${route}</b><div class="pp">${dates}</div></span>
         <span style="text-align:right"><b>${money(dm)}</b> <span class="pp">per person</span>${hb?`<div class="pp">best layover deal: ${money(hb.total)} via ${hb.hub}</div>`:''}</span></summary>
       <div style="margin-top:8px">${(c.direct?.options||[]).slice(0,8).map(flightRow).join('') || '<div class="empty">No fares found.</div>'}
