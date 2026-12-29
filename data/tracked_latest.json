@@ -1,22 +1,22 @@
 {
  "ORD-PHL-EWR-GVA-GVA-2027-05-17-2027-05-24-any": {
-  "checked_at": "2026-12-28T22:38:48+00:00",
+  "checked_at": "2026-12-29T20:07:08+00:00",
   "by_origin": {
    "ORD": {
     "name": "Chicago O'Hare",
-    "direct": 795,
+    "direct": 793,
     "hub": null,
     "hub_city": null
    },
    "PHL": {
     "name": "Philadelphia",
-    "direct": 779,
+    "direct": 778,
     "hub": null,
     "hub_city": null
    },
    "EWR": {
     "name": "Newark",
-    "direct": 658,
+    "direct": 657,
     "hub": null,
     "hub_city": null
    }
@@ -25,13 +25,13 @@
    {
     "origin": "EWR",
     "kind": "direct",
-    "total": 658,
+    "total": 657,
     "tickets": [
      {
       "label": "EWR \u2192 GVA \u00b7 one ticket, round trip",
-      "price": 658,
+      "price": 657,
       "flight": {
-       "price": 658,
+       "price": 657,
        "total_duration": 1275,
        "stops": 1,
        "layovers": [
@@ -74,7 +74,7 @@
       },
       "alternatives": [
        {
-        "price": 698,
+        "price": 699,
         "total_duration": 655,
         "stops": 1,
         "layovers": [
@@ -116,7 +116,7 @@
         "via_partner": true
        },
        {
-        "price": 732,
+        "price": 733,
         "total_duration": 910,
         "stops": 2,
         "layovers": [
@@ -407,54 +407,11 @@
         "carrier": "UA",
         "big3": "UA",
         "via_partner": false
-       },
-       {
-        "price": 1302,
-        "total_duration": 590,
-        "stops": 1,
-        "layovers": [
-         {
-          "id": "ZRH",
-          "duration": 55,
-          "overnight": false
-         }
-        ],
-        "segments": [
-         {
-          "airline": "United",
-          "code": "UA",
-          "flight_number": "UA 134",
-          "from": "EWR",
-          "to": "ZRH",
-          "dep": "2027-05-17 18:10",
-          "arr": "2027-05-18 08:15",
-          "duration": 485,
-          "airplane": "Boeing 767"
-         },
-         {
-          "airline": "SWISS",
-          "code": "LX",
-          "flight_number": "LX 2804",
-          "from": "ZRH",
-          "to": "GVA",
-          "dep": "2027-05-18 09:10",
-          "arr": "2027-05-18 10:00",
-          "duration": 50,
-          "airplane": "Airbus A320neo"
-         }
-        ],
-        "carriers": [
-         "LX",
-         "UA"
-        ],
-        "carrier": "UA",
-        "big3": "UA",
-        "via_partner": false
        }
       ],
       "by_airline": {
-       "SK": 658,
-       "DL": 658,
+       "SK": 657,
+       "DL": 657,
        "UA": 748,
        "TP": 748,
        "AA": 839,
@@ -468,19 +425,19 @@
    {
     "origin": "PHL",
     "kind": "direct",
-    "total": 779,
+    "total": 778,
     "tickets": [
      {
       "label": "PHL \u2192 GVA \u00b7 one ticket, round trip",
-      "price": 779,
+      "price": 778,
       "flight": {
-       "price": 779,
-       "total_duration": 1150,
+       "price": 778,
+       "total_duration": 605,
        "stops": 1,
        "layovers": [
         {
          "id": "LHR",
-         "duration": 620,
+         "duration": 80,
          "overnight": false
         }
        ],
@@ -499,13 +456,13 @@
         {
          "airline": "British Airways",
          "code": "BA",
-         "flight_number": "BA 746",
+         "flight_number": "BA 744",
          "from": "LHR",
          "to": "GVA",
-         "dep": "2027-05-18 17:10",
-         "arr": "2027-05-18 19:55",
-         "duration": 105,
-         "airplane": "Airbus A320neo"
+         "dep": "2027-05-18 08:10",
+         "arr": "2027-05-18 10:50",
+         "duration": 100,
+         "airplane": "Airbus A320"
         }
        ],
        "carriers": [
@@ -517,49 +474,7 @@
       },
       "alternatives": [
        {
-        "price": 780,
-        "total_duration": 605,
-        "stops": 1,
-        "layovers": [
-         {
-          "id": "LHR",
-          "duration": 80,
-          "overnight": false
-         }
-        ],
-        "segments": [
-         {
-          "airline": "British Airways",
-          "code": "BA",
-          "flight_number": "BA 66",
-          "from": "PHL",
-          "to": "LHR",
-          "dep": "2027-05-17 18:45",
-          "arr": "2027-05-18 06:50",
-          "duration": 425,
-          "airplane": "Airbus A350"
-         },
-         {
-          "airline": "British Airways",
-          "code": "BA",
-          "flight_number": "BA 744",
-          "from": "LHR",
-          "to": "GVA",
-          "dep": "2027-05-18 08:10",
-          "arr": "2027-05-18 10:50",
-          "duration": 100,
-          "airplane": "Airbus A320"
-         }
-        ],
-        "carriers": [
-         "BA"
-        ],
-        "carrier": "BA",
-        "big3": "AA",
-        "via_partner": true
-       },
-       {
-        "price": 780,
+        "price": 778,
         "total_duration": 770,
         "stops": 1,
         "layovers": [
@@ -602,13 +517,13 @@
         "via_partner": false
        },
        {
-        "price": 833,
-        "total_duration": 790,
+        "price": 778,
+        "total_duration": 755,
         "stops": 1,
         "layovers": [
          {
           "id": "LHR",
-          "duration": 235,
+          "duration": 220,
           "overnight": false
          }
         ],
@@ -619,21 +534,21 @@
           "flight_number": "AA 736",
           "from": "PHL",
           "to": "LHR",
-          "dep": "2027-05-17 19:20",
-          "arr": "2027-05-18 07:50",
-          "duration": 450,
+          "dep": "2027-05-17 22:10",
+          "arr": "2027-05-18 10:20",
+          "duration": 430,
           "airplane": "Boeing 787"
          },
          {
           "airline": "British Airways",
           "code": "BA",
-          "flight_number": "BA 748",
+          "flight_number": "BA 750",
           "from": "LHR",
           "to": "GVA",
-          "dep": "2027-05-18 11:45",
-          "arr": "2027-05-18 14:30",
+          "dep": "2027-05-18 14:00",
+          "arr": "2027-05-18 16:45",
           "duration": 105,
-          "airplane": "Airbus A320"
+          "airplane": "Airbus A320neo"
          }
         ],
         "carriers": [
@@ -643,6 +558,48 @@
         "carrier": "AA",
         "big3": "AA",
         "via_partner": false
+       },
+       {
+        "price": 778,
+        "total_duration": 1045,
+        "stops": 1,
+        "layovers": [
+         {
+          "id": "LHR",
+          "duration": 515,
+          "overnight": false
+         }
+        ],
+        "segments": [
+         {
+          "airline": "British Airways",
+          "code": "BA",
+          "flight_number": "BA 66",
+          "from": "PHL",
+          "to": "LHR",
+          "dep": "2027-05-17 18:45",
+          "arr": "2027-05-18 06:50",
+          "duration": 425,
+          "airplane": "Airbus A350"
+         },
+         {
+          "airline": "British Airways",
+          "code": "BA",
+          "flight_number": "BA 752",
+          "from": "LHR",
+          "to": "GVA",
+          "dep": "2027-05-18 15:25",
+          "arr": "2027-05-18 18:10",
+          "duration": 105,
+          "airplane": "Airbus A320neo"
+         }
+        ],
+        "carriers": [
+         "BA"
+        ],
+        "carrier": "BA",
+        "big3": "AA",
+        "via_partner": true
        },
        {
         "price": 857,
@@ -968,12 +925,12 @@
        }
       ],
       "by_airline": {
-       "BA": 779,
-       "AA": 779,
+       "BA": 778,
+       "AA": 778,
        "UA": 857,
        "4Y": 857,
        "DL": 894,
-       "AC": 995,
+       "AC": 895,
        "B6": 1154
       },
       "price_level": "typical",
@@ -984,13 +941,13 @@
    {
     "origin": "ORD",
     "kind": "direct",
-    "total": 795,
+    "total": 793,
     "tickets": [
      {
       "label": "ORD \u2192 GVA \u00b7 one ticket, round trip",
-      "price": 795,
+      "price": 793,
       "flight": {
-       "price": 795,
+       "price": 793,
        "total_duration": 801,
        "stops": 5,
        "layovers": [
@@ -1097,7 +1054,7 @@
       },
       "alternatives": [
        {
-        "price": 795,
+        "price": 793,
         "total_duration": 812,
         "stops": 5,
         "layovers": [
@@ -1203,7 +1160,7 @@
         "via_partner": true
        },
        {
-        "price": 795,
+        "price": 793,
         "total_duration": 862,
         "stops": 4,
         "layovers": [
@@ -1283,6 +1240,90 @@
           "arr": "2027-05-18 16:27",
           "duration": 38,
           "airplane": "Train"
+         }
+        ],
+        "carriers": [
+         "LX"
+        ],
+        "carrier": "LX",
+        "big3": "UA",
+        "via_partner": true
+       },
+       {
+        "price": 874,
+        "total_duration": 645,
+        "stops": 1,
+        "layovers": [
+         {
+          "id": "ZRH",
+          "duration": 65,
+          "overnight": false
+         }
+        ],
+        "segments": [
+         {
+          "airline": "SWISS",
+          "code": "LX",
+          "flight_number": "LX 9",
+          "from": "ORD",
+          "to": "ZRH",
+          "dep": "2027-05-17 19:05",
+          "arr": "2027-05-18 10:50",
+          "duration": 525,
+          "airplane": "Boeing 777"
+         },
+         {
+          "airline": "SWISS",
+          "code": "LX",
+          "flight_number": "LX 2824",
+          "from": "ZRH",
+          "to": "GVA",
+          "dep": "2027-05-18 11:55",
+          "arr": "2027-05-18 12:50",
+          "duration": 55,
+          "airplane": "Airbus A220-300 Passenger"
+         }
+        ],
+        "carriers": [
+         "LX"
+        ],
+        "carrier": "LX",
+        "big3": "UA",
+        "via_partner": true
+       },
+       {
+        "price": 874,
+        "total_duration": 675,
+        "stops": 1,
+        "layovers": [
+         {
+          "id": "ZRH",
+          "duration": 85,
+          "overnight": false
+         }
+        ],
+        "segments": [
+         {
+          "airline": "SWISS",
+          "code": "LX",
+          "flight_number": "LX 7",
+          "from": "ORD",
+          "to": "ZRH",
+          "dep": "2027-05-17 14:20",
+          "arr": "2027-05-18 06:10",
+          "duration": 530,
+          "airplane": "Airbus A340"
+         },
+         {
+          "airline": "SWISS",
+          "code": "LX",
+          "flight_number": "LX 2802",
+          "from": "ZRH",
+          "to": "GVA",
+          "dep": "2027-05-18 07:35",
+          "arr": "2027-05-18 08:35",
+          "duration": 60,
+          "airplane": "Airbus A320"
          }
         ],
         "carriers": [
@@ -1379,133 +1420,7 @@
         "via_partner": false
        },
        {
-        "price": 911,
-        "total_duration": 760,
-        "stops": 1,
-        "layovers": [
-         {
-          "id": "ZRH",
-          "duration": 180,
-          "overnight": false
-         }
-        ],
-        "segments": [
-         {
-          "airline": "SWISS",
-          "code": "LX",
-          "flight_number": "LX 7",
-          "from": "ORD",
-          "to": "ZRH",
-          "dep": "2027-05-17 14:20",
-          "arr": "2027-05-18 06:10",
-          "duration": 530,
-          "airplane": "Airbus A340"
-         },
-         {
-          "airline": "SWISS",
-          "code": "LX",
-          "flight_number": "LX 2804",
-          "from": "ZRH",
-          "to": "GVA",
-          "dep": "2027-05-18 09:10",
-          "arr": "2027-05-18 10:00",
-          "duration": 50,
-          "airplane": "Airbus A320neo"
-         }
-        ],
-        "carriers": [
-         "LX"
-        ],
-        "carrier": "LX",
-        "big3": "UA",
-        "via_partner": true
-       },
-       {
-        "price": 916,
-        "total_duration": 645,
-        "stops": 1,
-        "layovers": [
-         {
-          "id": "ZRH",
-          "duration": 65,
-          "overnight": false
-         }
-        ],
-        "segments": [
-         {
-          "airline": "SWISS",
-          "code": "LX",
-          "flight_number": "LX 9",
-          "from": "ORD",
-          "to": "ZRH",
-          "dep": "2027-05-17 19:05",
-          "arr": "2027-05-18 10:50",
-          "duration": 525,
-          "airplane": "Boeing 777"
-         },
-         {
-          "airline": "SWISS",
-          "code": "LX",
-          "flight_number": "LX 2824",
-          "from": "ZRH",
-          "to": "GVA",
-          "dep": "2027-05-18 11:55",
-          "arr": "2027-05-18 12:50",
-          "duration": 55,
-          "airplane": "Airbus A220-300 Passenger"
-         }
-        ],
-        "carriers": [
-         "LX"
-        ],
-        "carrier": "LX",
-        "big3": "UA",
-        "via_partner": true
-       },
-       {
-        "price": 916,
-        "total_duration": 675,
-        "stops": 1,
-        "layovers": [
-         {
-          "id": "ZRH",
-          "duration": 85,
-          "overnight": false
-         }
-        ],
-        "segments": [
-         {
-          "airline": "SWISS",
-          "code": "LX",
-          "flight_number": "LX 7",
-          "from": "ORD",
-          "to": "ZRH",
-          "dep": "2027-05-17 14:20",
-          "arr": "2027-05-18 06:10",
-          "duration": 530,
-          "airplane": "Airbus A340"
-         },
-         {
-          "airline": "SWISS",
-          "code": "LX",
-          "flight_number": "LX 2802",
-          "from": "ZRH",
-          "to": "GVA",
-          "dep": "2027-05-18 07:35",
-          "arr": "2027-05-18 08:35",
-          "duration": 60,
-          "airplane": "Airbus A320"
-         }
-        ],
-        "carriers": [
-         "LX"
-        ],
-        "carrier": "LX",
-        "big3": "UA",
-        "via_partner": true
-       },
-       {
-        "price": 932,
+        "price": 933,
         "total_duration": 1195,
         "stops": 1,
         "layovers": [
@@ -1587,18 +1502,60 @@
         "carrier": "EI",
         "big3": "AA",
         "via_partner": true
+       },
+       {
+        "price": 953,
+        "total_duration": 655,
+        "stops": 1,
+        "layovers": [
+         {
+          "id": "LHR",
+          "duration": 75,
+          "overnight": false
+         }
+        ],
+        "segments": [
+         {
+          "airline": "British Airways",
+          "code": "BA",
+          "flight_number": "BA 294",
+          "from": "ORD",
+          "to": "LHR",
+          "dep": "2027-05-17 16:55",
+          "arr": "2027-05-18 06:55",
+          "duration": 480,
+          "airplane": "Boeing 777"
+         },
+         {
+          "airline": "British Airways",
+          "code": "BA",
+          "flight_number": "BA 744",
+          "from": "LHR",
+          "to": "GVA",
+          "dep": "2027-05-18 08:10",
+          "arr": "2027-05-18 10:50",
+          "duration": 100,
+          "airplane": "Airbus A320"
+         }
+        ],
+        "carriers": [
+         "BA"
+        ],
+        "carrier": "BA",
+        "big3": "AA",
+        "via_partner": true
        }
       ],
       "by_airline": {
-       "UA": 795,
-       "LX": 795,
-       "OS": 932,
+       "LX": 793,
+       "UA": 793,
+       "OS": 933,
        "AA": 952,
        "EI": 952,
        "BA": 953,
        "DL": 953,
        "AF": 953,
-       "KL": 956
+       "KL": 957
       },
       "price_level": "typical",
       "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTA1LTE3agcIARIDT1JEcgcIARIDR1ZBGh4SCjIwMjctMDUtMjRqBwgBEgNHVkFyBwgBEgNPUkRAAUgBcAGYAQE&tfu=EgIIAQ"
